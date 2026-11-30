@@ -100,26 +100,35 @@ script = ExtResource("1_ig7tw")
 [node name="Area2D" type="Area2D" parent="Detector" unique_id=1029241159]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Detector/Area2D" unique_id=1232461974]
-position = Vector2(589, 612)
+position = Vector2(586, 587)
 shape = SubResource("RectangleShape2D_0xm2m")
 
+[node name="DownTarget" parent="Detector" unique_id=1981538189 instance=ExtResource("7_272bh")]
+position = Vector2(122, 586)
+
+[node name="UpTarget" parent="Detector" unique_id=1097544517 instance=ExtResource("7_272bh")]
+position = Vector2(350, 589)
+
+[node name="RightTarget" parent="Detector" unique_id=1841983396 instance=ExtResource("7_272bh")]
+position = Vector2(632, 588)
+
+[node name="LeftTarget" parent="Detector" unique_id=542231384 instance=ExtResource("7_272bh")]
+position = Vector2(912, 588)
+
 [node name="ArrowGenerator" parent="." unique_id=801273691 instance=ExtResource("2_0xm2m")]
-position = Vector2(68, 2)
+position = Vector2(125, 4)
 
 [node name="ArrowGeneratorRight" parent="." unique_id=61200260 instance=ExtResource("3_lquwl")]
-position = Vector2(155, 1)
+position = Vector2(657, 12)
 
 [node name="ArrowGeneratorLeft" parent="." unique_id=790667679 instance=ExtResource("4_7mycd")]
-position = Vector2(194, 2)
+position = Vector2(937, 14)
 
 [node name="ArrowGeneratorUp" parent="." unique_id=1242904232 instance=ExtResource("5_272bh")]
-position = Vector2(111, 2)
+position = Vector2(369, 9)
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer" parent="." unique_id=488850050]
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1095798102]
 libraries/ = SubResource("AnimationLibrary_5vw27")
 autoplay = &"Mr smith song"
-
-[node name="Target" parent="." unique_id=1981538189 instance=ExtResource("7_272bh")]
-position = Vector2(354, 542)
