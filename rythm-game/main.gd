@@ -6,8 +6,12 @@ var Left: bool = false
 var Right: bool = false
 
 @onready var area_2d: Area2D = $Detector/Area2D
-@onready var arrow_generator: Node2D = $ArrowGenerator
+@onready var arrow_generator: Node2D = $dddddArrowGenerator
 @onready var arrow_generator_up: Node2D = $ArrowGeneratorUp
+@onready var down_target: Node2D = $Detector/DownTarget
+@onready var up_target: Node2D = $Detector/UpTarget
+@onready var right_target: Node2D = $Detector/RightTarget
+@onready var left_target: Node2D = $Detector/LeftTarget
 
 
 func _input(event: InputEvent) -> void:
@@ -35,10 +39,10 @@ func _input(event: InputEvent) -> void:
 func _process(_delta: float) -> void:
 	for x in area_2d.get_overlapping_areas():
 		if Down == true and x.name == "Down":
-			print("ddddddddd")
+			down_target.animation_player.play("Hit'")
 		if Up == true and x.name == "Up":
-			print("ffffffff")
+			up_target.animation_player.play("Hit'")
 		if Left == true and x.name == "Left":
-			print("jjjjjjj")
+			left_target.animation_player.play("Hit'")
 		if Right == true and x.name == "Right":
-			print("kkkkkkkkk")
+			right_target.animation_player.play("Hit'")

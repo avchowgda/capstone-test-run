@@ -1,6 +1,6 @@
-[gd_scene format=3 uid="uid://tbhktsf3ynw0"]
+[gd_scene format=3 uid="uid://bdvopip4fh1gt"]
 
-[ext_resource type="Script" path="res://target.gd" id="1_e1yvt"]
+[ext_resource type="Script" uid="uid://cbbwo58f8b4n5" path="res://target.gd" id="1_e1yvt"]
 [ext_resource type="Texture2D" uid="uid://crdns0sdd317u" path="res://2x/target.png" id="1_t2jmu"]
 
 [sub_resource type="Animation" id="Animation_t2jmu"]
