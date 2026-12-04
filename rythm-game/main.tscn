@@ -6,17 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://c1ve1kd21d414" path="res://arrow_generator_left.tscn" id="4_7mycd"]
 [ext_resource type="PackedScene" uid="uid://u0kxwyfp3qyr" path="res://arrow_generator_up.tscn" id="5_272bh"]
 [ext_resource type="AudioStream" uid="uid://4drgy4gh2n3y" path="res://Music/Mr Smith - Cool J.mp3" id="6_7mycd"]
-<<<<<<< Updated upstream
-[ext_resource type="PackedScene" path="res://target.tscn" id="7_272bh"]
-=======
 [ext_resource type="PackedScene" uid="uid://bdvopip4fh1gt" path="res://target.tscn" id="7_272bh"]
-<<<<<<< HEAD
-[ext_resource type="Script" uid="uid://dawpb58ba834h" path="res://garbage_collector.gd" id="8_4c57u"]
-[ext_resource type="FontFile" uid="uid://qwsp5l6c3uqb" path="res://Font/Barriecito-Regular.ttf" id="9_efxa6"]
-[ext_resource type="Script" uid="uid://b6j8yyujavg17" path="res://player_feedback_ui.gd" id="10_dg77c"]
-=======
->>>>>>> 27bf8e66599d98fac16b7f6668ee8a3becf63af2
->>>>>>> Stashed changes
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0xm2m"]
 size = Vector2(1170, 69)
@@ -24,7 +14,6 @@ size = Vector2(1170, 69)
 [sub_resource type="Animation" id="Animation_272bh"]
 resource_name = "Mr smith song"
 length = 117.0
-loop_mode = 2
 tracks/0/type = "audio"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -37,7 +26,7 @@ tracks/0/keys = {
 "start_offset": 0.0,
 "stream": ExtResource("6_7mycd")
 }],
-"times": PackedFloat32Array(0.26666668)
+"times": PackedFloat32Array(0.06666667)
 }
 tracks/0/use_blend = true
 tracks/1/type = "method"
@@ -47,20 +36,8 @@ tracks/1/path = NodePath("ArrowGenerator")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
-<<<<<<< Updated upstream
-"times": PackedFloat32Array(0, 1.7666667, 4.9666667, 8.333333, 8.9, 10.4, 15.266666, 16.2, 19.233332, 20.966667, 24.395494, 25.355566, 26.28858, 30.017286, 30.456356, 30.978846, 33.683952),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
-=======
-<<<<<<< HEAD
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"values": [{
-"args": [],
-"method": &"make_arrow"
-=======
 "times": PackedFloat32Array(1.7666667, 4.9666667, 8.333333, 8.9, 10.4, 15.266666, 16.2, 19.233332, 20.966667, 24.395494, 25.355566, 26.28858, 30.017286, 30.456356, 30.978846, 33.683952),
 "transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
->>>>>>> Stashed changes
 "values": [{
 "args": [],
 "method": &"make_arrow"
@@ -109,13 +86,6 @@ tracks/1/keys = {
 }, {
 "args": [],
 "method": &"make_arrow"
-<<<<<<< Updated upstream
-}, {
-"args": [],
-"method": &"make_arrow"
-=======
->>>>>>> 27bf8e66599d98fac16b7f6668ee8a3becf63af2
->>>>>>> Stashed changes
 }]
 }
 tracks/2/type = "method"
@@ -125,20 +95,8 @@ tracks/2/path = NodePath("ArrowGeneratorRight")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
-<<<<<<< Updated upstream
-"times": PackedFloat32Array(0.26666668, 1.3333334, 4.4, 6.9333334, 10.266666, 10.766666, 15.166667, 17.363937, 18.766666, 19.199999, 19.666666, 23.433332, 23.8, 24.866667, 25.803413, 26.680447, 30.017286, 31.403368, 33.683952),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
-=======
-<<<<<<< HEAD
-"times": PackedFloat32Array(0.26666668),
-"transitions": PackedFloat32Array(1),
-"values": [{
-"args": [],
-"method": &"make_arrow"
-=======
 "times": PackedFloat32Array(1.3333334, 4.4, 6.9333334, 10.266666, 10.766666, 15.166667, 17.363937, 18.766666, 19.199999, 19.666666, 23.433332, 23.8, 24.866667, 25.803413, 26.680447, 30.017286, 31.403368, 33.683952),
 "transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
->>>>>>> Stashed changes
 "values": [{
 "args": [],
 "method": &"make_arrow"
@@ -193,13 +151,6 @@ tracks/2/keys = {
 }, {
 "args": [],
 "method": &"make_arrow"
-<<<<<<< Updated upstream
-}, {
-"args": [],
-"method": &"make_arrow"
-=======
->>>>>>> 27bf8e66599d98fac16b7f6668ee8a3becf63af2
->>>>>>> Stashed changes
 }]
 }
 tracks/3/type = "method"
@@ -209,20 +160,8 @@ tracks/3/path = NodePath("ArrowGeneratorLeft")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
 tracks/3/keys = {
-<<<<<<< Updated upstream
-"times": PackedFloat32Array(0.4, 1, 4.766667, 8.633333, 10.5, 12.2, 12.933333, 15.366667, 16.166666, 16.866667, 18.766666, 23.133333, 27.226261, 28.137505, 29.084515, 30.017286, 30.978846, 34.183952),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
-=======
-<<<<<<< HEAD
-"times": PackedFloat32Array(0.4),
-"transitions": PackedFloat32Array(1),
-"values": [{
-"args": [],
-"method": &"make_arrow"
-=======
 "times": PackedFloat32Array(1, 4.766667, 8.633333, 10.5, 12.2, 12.933333, 15.366667, 16.166666, 16.866667, 18.766666, 23.133333, 27.226261, 28.137505, 29.084515, 30.017286, 30.978846, 34.183952),
 "transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
->>>>>>> Stashed changes
 "values": [{
 "args": [],
 "method": &"make_arrow"
@@ -274,13 +213,6 @@ tracks/3/keys = {
 }, {
 "args": [],
 "method": &"make_arrow"
-<<<<<<< Updated upstream
-}, {
-"args": [],
-"method": &"make_arrow"
-=======
->>>>>>> 27bf8e66599d98fac16b7f6668ee8a3becf63af2
->>>>>>> Stashed changes
 }]
 }
 tracks/4/type = "method"
@@ -290,16 +222,6 @@ tracks/4/path = NodePath("ArrowGeneratorUp")
 tracks/4/interp = 1
 tracks/4/loop_wrap = true
 tracks/4/keys = {
-<<<<<<< Updated upstream
-=======
-<<<<<<< HEAD
-"times": PackedFloat32Array(0.7),
-"transitions": PackedFloat32Array(1),
-"values": [{
-"args": [],
-"method": &"make_arrow"
-=======
->>>>>>> Stashed changes
 "times": PackedFloat32Array(0.7, 6.733333, 7.2, 11.066667, 15.6, 17.815619, 20.133333, 20.577417, 22.457546, 22.933332, 27.697433, 28.594683, 29.527697, 30.978846, 34.183952),
 "transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
 "values": [{
@@ -347,10 +269,6 @@ tracks/4/keys = {
 }, {
 "args": [],
 "method": &"make_arrow"
-<<<<<<< Updated upstream
-=======
->>>>>>> 27bf8e66599d98fac16b7f6668ee8a3becf63af2
->>>>>>> Stashed changes
 }]
 }
 
@@ -358,16 +276,6 @@ tracks/4/keys = {
 _data = {
 &"Mr smith song": SubResource("Animation_272bh")
 }
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_ycdy4"]
-size = Vector2(1245, 302)
-
-[sub_resource type="Theme" id="Theme_w48qg"]
-Label/colors/font_color = Color(1, 1, 1, 1)
-Label/colors/font_outline_color = Color(0, 0, 0, 1)
-Label/constants/outline_size = 15
-Label/font_sizes/font_size = 50
-Label/fonts/font = ExtResource("9_efxa6")
 
 [node name="Main" type="Node2D" unique_id=381773178]
 script = ExtResource("1_ig7tw")
@@ -384,29 +292,13 @@ shape = SubResource("RectangleShape2D_0xm2m")
 position = Vector2(122, 586)
 
 [node name="UpTarget" parent="Detector" unique_id=1097544517 instance=ExtResource("7_272bh")]
-<<<<<<< Updated upstream
 position = Vector2(350, 589)
-=======
-<<<<<<< HEAD
-position = Vector2(944, 585)
-=======
-position = Vector2(350, 589)
->>>>>>> 27bf8e66599d98fac16b7f6668ee8a3becf63af2
->>>>>>> Stashed changes
 
 [node name="RightTarget" parent="Detector" unique_id=1841983396 instance=ExtResource("7_272bh")]
 position = Vector2(632, 588)
 
 [node name="LeftTarget" parent="Detector" unique_id=542231384 instance=ExtResource("7_272bh")]
-<<<<<<< Updated upstream
 position = Vector2(912, 588)
-=======
-<<<<<<< HEAD
-position = Vector2(363, 582)
-=======
-position = Vector2(912, 588)
->>>>>>> 27bf8e66599d98fac16b7f6668ee8a3becf63af2
->>>>>>> Stashed changes
 
 [node name="ArrowGenerator" parent="." unique_id=801273691 instance=ExtResource("2_0xm2m")]
 position = Vector2(125, 4)
@@ -415,69 +307,13 @@ position = Vector2(125, 4)
 position = Vector2(657, 12)
 
 [node name="ArrowGeneratorLeft" parent="." unique_id=790667679 instance=ExtResource("4_7mycd")]
-<<<<<<< Updated upstream
 position = Vector2(937, 14)
 
 [node name="ArrowGeneratorUp" parent="." unique_id=1242904232 instance=ExtResource("5_272bh")]
 position = Vector2(369, 9)
-=======
-<<<<<<< HEAD
-position = Vector2(356, 7)
-
-[node name="ArrowGeneratorUp" parent="." unique_id=1242904232 instance=ExtResource("5_272bh")]
-position = Vector2(938, 13)
-=======
-position = Vector2(937, 14)
-
-[node name="ArrowGeneratorUp" parent="." unique_id=1242904232 instance=ExtResource("5_272bh")]
-position = Vector2(369, 9)
->>>>>>> 27bf8e66599d98fac16b7f6668ee8a3becf63af2
->>>>>>> Stashed changes
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer" parent="." unique_id=488850050]
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1095798102]
 libraries/ = SubResource("AnimationLibrary_5vw27")
 autoplay = &"Mr smith song"
-
-[node name="GarbageCollector" type="Area2D" parent="." unique_id=1109133419]
-position = Vector2(205, 758)
-script = ExtResource("8_4c57u")
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="GarbageCollector" unique_id=1484394853]
-position = Vector2(376.5, 79)
-shape = SubResource("RectangleShape2D_ycdy4")
-
-[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=889696451]
-visible = false
-
-[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer" unique_id=1388067387]
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-theme = SubResource("Theme_w48qg")
-theme_override_constants/margin_left = 10
-theme_override_constants/margin_top = 10
-theme_override_constants/margin_right = 10
-theme_override_constants/margin_bottom = 10
-
-[node name="PlayerFeedbackUI" type="VBoxContainer" parent="CanvasLayer/MarginContainer" unique_id=561553763]
-layout_mode = 2
-script = ExtResource("10_dg77c")
-
-[node name="Indicator" type="Label" parent="CanvasLayer/MarginContainer/PlayerFeedbackUI" unique_id=546621122]
-layout_mode = 2
-horizontal_alignment = 2
-
-[node name="Timer" type="Timer" parent="CanvasLayer/MarginContainer/PlayerFeedbackUI/Indicator" unique_id=1024620732]
-wait_time = 0.3
-one_shot = true
-
-[node name="Score" type="Label" parent="CanvasLayer/MarginContainer/PlayerFeedbackUI" unique_id=213852556]
-layout_mode = 2
-text = "Score:0"
-horizontal_alignment = 2
-
-[connection signal="area_entered" from="GarbageCollector" to="GarbageCollector" method="_on_area_entered"]
