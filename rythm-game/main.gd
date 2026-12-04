@@ -12,14 +12,7 @@ var Right: bool = false
 @onready var up_target: Node2D = $Detector/UpTarget
 @onready var right_target: Node2D = $Detector/RightTarget
 @onready var left_target: Node2D = $Detector/LeftTarget
-<<<<<<< Updated upstream
-=======
-<<<<<<< HEAD
-signal hit
-=======
->>>>>>> Stashed changes
 
->>>>>>> 27bf8e66599d98fac16b7f6668ee8a3becf63af2
 
 func _input(event: InputEvent) -> void:
 	if event.is_action_pressed("Down1"):
@@ -45,36 +38,11 @@ func _input(event: InputEvent) -> void:
 
 func _process(_delta: float) -> void:
 	for x in area_2d.get_overlapping_areas():
-<<<<<<< Updated upstream
 		if Down == true and x.name == "Down":
 			down_target.animation_player.play("Hit'")
 		if Up == true and x.name == "Up":
 			up_target.animation_player.play("Hit'")
-=======
-<<<<<<< HEAD
-		if Down == true and x.name.contains("Down"):
-			down_target.animation_player.play("Hit'")
-			hit.emit()
-		if Up == true and x.name == "Up":
-			up_target.animation_player.play("Hit'")
-			hit.emit()
-		if Left == true and x.name.contains("Left"):
-			left_target.animation_player.play("Hit'")
-			hit.emit()
-		if Right == true and x.name.contains("Up"):
-			right_target.animation_player.play("Hit'")
-			hit.emit()
-=======
-		if Down == true and x.name == "Down":
-			down_target.animation_player.play("Hit'")
-		if Up == true and x.name == "Up":
-			up_target.animation_player.play("Hit'")
->>>>>>> Stashed changes
 		if Left == true and x.name == "Left":
 			left_target.animation_player.play("Hit'")
 		if Right == true and x.name == "Right":
 			right_target.animation_player.play("Hit'")
-<<<<<<< Updated upstream
-=======
->>>>>>> 27bf8e66599d98fac16b7f6668ee8a3becf63af2
->>>>>>> Stashed changes
