@@ -6,7 +6,7 @@ var Left: bool = false
 var Right: bool = false
 
 @onready var area_2d: Area2D = $Detector/Area2D
-@onready var arrow_generator: Node2D = $dddddArrowGenerator
+@onready var arrow_generator: Node2D = $ArrowGenerator
 @onready var arrow_generator_up: Node2D = $ArrowGeneratorUp
 @onready var down_target: Node2D = $Detector/DownTarget
 @onready var up_target: Node2D = $Detector/UpTarget

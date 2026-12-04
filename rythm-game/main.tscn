@@ -7,6 +7,8 @@
 [ext_resource type="PackedScene" uid="uid://u0kxwyfp3qyr" path="res://arrow_generator_up.tscn" id="5_272bh"]
 [ext_resource type="AudioStream" uid="uid://4drgy4gh2n3y" path="res://Music/Mr Smith - Cool J.mp3" id="6_7mycd"]
 [ext_resource type="PackedScene" uid="uid://bdvopip4fh1gt" path="res://target.tscn" id="7_272bh"]
+[ext_resource type="Script" uid="uid://dawpb58ba834h" path="res://garbage_collector.gd" id="8_5vw27"]
+[ext_resource type="FontFile" uid="uid://qwsp5l6c3uqb" path="res://Font/Barriecito-Regular.ttf" id="9_kek77"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0xm2m"]
 size = Vector2(1170, 69)
@@ -277,6 +279,16 @@ _data = {
 &"Mr smith song": SubResource("Animation_272bh")
 }
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kek77"]
+size = Vector2(1169, 235)
+
+[sub_resource type="Theme" id="Theme_4c57u"]
+Label/colors/font_color = Color(1, 1, 1, 1)
+Label/colors/font_outline_color = Color(0, 0, 0, 1)
+Label/constants/outline_size = 15
+Label/font_sizes/font_size = 50
+Label/fonts/font = ExtResource("9_kek77")
+
 [node name="Main" type="Node2D" unique_id=381773178]
 script = ExtResource("1_ig7tw")
 
@@ -317,3 +329,39 @@ position = Vector2(369, 9)
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1095798102]
 libraries/ = SubResource("AnimationLibrary_5vw27")
 autoplay = &"Mr smith song"
+
+[node name="garbage collector" type="Area2D" parent="." unique_id=1046231458]
+script = ExtResource("8_5vw27")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="garbage collector" unique_id=734182812]
+position = Vector2(585, 765)
+shape = SubResource("RectangleShape2D_kek77")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1020660195]
+
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer" unique_id=1971250579]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_4c57u")
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/MarginContainer" unique_id=1012818071]
+layout_mode = 2
+
+[node name="Indicator" type="Label" parent="CanvasLayer/MarginContainer/VBoxContainer" unique_id=627517944]
+layout_mode = 2
+text = "nsad"
+horizontal_alignment = 2
+
+[node name="Score" type="Label" parent="CanvasLayer/MarginContainer/VBoxContainer" unique_id=2046643077]
+layout_mode = 2
+text = "Score: 0"
+horizontal_alignment = 2
+
+[connection signal="area_entered" from="garbage collector" to="garbage collector" method="_on_area_entered"]
