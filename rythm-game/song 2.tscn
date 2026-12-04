@@ -1,0 +1,126 @@
+[gd_scene format=3 uid="uid://d7ti5rytk0dd"]
+
+[ext_resource type="Script" uid="uid://dnw6dkw08sw3w" path="res://main.gd" id="1_om8f3"]
+[ext_resource type="PackedScene" uid="uid://bdvopip4fh1gt" path="res://target.tscn" id="2_sjmp0"]
+[ext_resource type="PackedScene" uid="uid://cbr1eeta3p26r" path="res://arrow_generator.tscn" id="3_4gkht"]
+[ext_resource type="PackedScene" uid="uid://btlbxj6vw8oal" path="res://arrow_generator_right.tscn" id="4_05aca"]
+[ext_resource type="PackedScene" uid="uid://c1ve1kd21d414" path="res://arrow_generator_left.tscn" id="5_ww8ei"]
+[ext_resource type="PackedScene" uid="uid://u0kxwyfp3qyr" path="res://arrow_generator_up.tscn" id="6_34coh"]
+[ext_resource type="AudioStream" uid="uid://cc1asfqun6sru" path="res://Music/1000 Handz - Daytime.mp3" id="7_7iy2t"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0xm2m"]
+size = Vector2(1170, 69)
+
+[sub_resource type="Animation" id="Animation_02l76"]
+resource_name = "1000 Handz"
+length = 100000.0
+tracks/0/type = "method"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ArrowGenerator")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.46666667, 1.2),
+"transitions": PackedFloat32Array(1, 1),
+"values": [{
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}]
+}
+tracks/1/type = "method"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("ArrowGeneratorRight")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"values": []
+}
+tracks/2/type = "method"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("ArrowGeneratorLeft")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"values": []
+}
+tracks/3/type = "method"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("ArrowGeneratorUp")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"values": []
+}
+tracks/4/type = "audio"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("AudioStreamPlayer")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("7_7iy2t")
+}],
+"times": PackedFloat32Array(0.43333334)
+}
+tracks/4/use_blend = true
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_mqv1n"]
+_data = {
+&"1000 Handz": SubResource("Animation_02l76")
+}
+
+[node name="Main" type="Node2D" unique_id=381773178]
+script = ExtResource("1_om8f3")
+
+[node name="Detector" type="Node2D" parent="." unique_id=1295504535]
+
+[node name="Area2D" type="Area2D" parent="Detector" unique_id=1029241159]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Detector/Area2D" unique_id=1232461974]
+position = Vector2(586, 587)
+shape = SubResource("RectangleShape2D_0xm2m")
+
+[node name="DownTarget" parent="Detector" unique_id=1981538189 instance=ExtResource("2_sjmp0")]
+position = Vector2(122, 586)
+
+[node name="UpTarget" parent="Detector" unique_id=1097544517 instance=ExtResource("2_sjmp0")]
+position = Vector2(350, 589)
+
+[node name="RightTarget" parent="Detector" unique_id=1841983396 instance=ExtResource("2_sjmp0")]
+position = Vector2(632, 588)
+
+[node name="LeftTarget" parent="Detector" unique_id=542231384 instance=ExtResource("2_sjmp0")]
+position = Vector2(912, 588)
+
+[node name="ArrowGenerator" parent="." unique_id=801273691 instance=ExtResource("3_4gkht")]
+position = Vector2(125, 4)
+
+[node name="ArrowGeneratorRight" parent="." unique_id=61200260 instance=ExtResource("4_05aca")]
+position = Vector2(657, 12)
+
+[node name="ArrowGeneratorLeft" parent="." unique_id=790667679 instance=ExtResource("5_ww8ei")]
+position = Vector2(937, 14)
+
+[node name="ArrowGeneratorUp" parent="." unique_id=1242904232 instance=ExtResource("6_34coh")]
+position = Vector2(369, 9)
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1455335010]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=258406016]
+libraries/ = SubResource("AnimationLibrary_mqv1n")
