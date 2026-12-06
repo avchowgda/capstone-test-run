@@ -5,6 +5,9 @@
 [sub_resource type="CircleShape2D" id="CircleShape2D_13o6e"]
 radius = 14.0
 
+[sub_resource type="CircleShape2D" id="CircleShape2D_vmn8k"]
+radius = 14.0
+
 [node name="Arrow(Clicker)" unique_id=632823950 instance=ExtResource("1_vmn8k")]
 
 [node name="Downgood" type="Area2D" parent="." index="1" unique_id=220556007]
@@ -16,7 +19,7 @@ shape = SubResource("CircleShape2D_13o6e")
 [node name="DownGreat" type="Area2D" parent="." index="2" unique_id=178599445]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="DownGreat" index="0" unique_id=407437686]
-shape = SubResource("CircleShape2D_13o6e")
+shape = SubResource("CircleShape2D_vmn8k")
 
 [node name="Downgood2" type="Area2D" parent="." index="3" unique_id=87345681]
 position = Vector2(0, 28)
