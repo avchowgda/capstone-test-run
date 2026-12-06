@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Rythm game"
-run/main_scene="uid://c51s4cdxbx35p"
+run/main_scene="uid://dxmrx4kpc8uy2"
 config/features=PackedStringArray("4.6", "Forward Plus")
 
 [input]

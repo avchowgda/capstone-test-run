@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dnw6dkw08sw3w" path="res://main.gd" id="1_ig7tw"]
 [ext_resource type="PackedScene" uid="uid://cbr1eeta3p26r" path="res://arrow_generator.tscn" id="2_0xm2m"]
+[ext_resource type="Texture2D" uid="uid://b2u076yhmh6r" path="res://PNG/summer8/Summer8.png" id="2_efxa6"]
 [ext_resource type="PackedScene" uid="uid://btlbxj6vw8oal" path="res://arrow_generator_right.tscn" id="3_lquwl"]
 [ext_resource type="PackedScene" uid="uid://c1ve1kd21d414" path="res://arrow_generator_left.tscn" id="4_7mycd"]
 [ext_resource type="PackedScene" uid="uid://u0kxwyfp3qyr" path="res://arrow_generator_up.tscn" id="5_272bh"]
@@ -12,7 +13,7 @@
 [ext_resource type="Script" uid="uid://b6j8yyujavg17" path="res://player_feedback_ui.gd" id="10_4c57u"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0xm2m"]
-size = Vector2(1183.375, 100)
+size = Vector2(1187, 18)
 
 [sub_resource type="Animation" id="Animation_272bh"]
 resource_name = "Mr smith song"
@@ -293,12 +294,17 @@ Label/fonts/font = ExtResource("9_kek77")
 [node name="Main" type="Node2D" unique_id=381773178]
 script = ExtResource("1_ig7tw")
 
+[node name="Background" type="Sprite2D" parent="." unique_id=487632263]
+position = Vector2(593, 340)
+scale = Vector2(0.5225694, 0.52391976)
+texture = ExtResource("2_efxa6")
+
 [node name="Detector" type="Node2D" parent="." unique_id=1295504535]
 
 [node name="Area2D" type="Area2D" parent="Detector" unique_id=1029241159]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Detector/Area2D" unique_id=1232461974]
-position = Vector2(570.6875, 550.5)
+position = Vector2(572.5, 553)
 shape = SubResource("RectangleShape2D_0xm2m")
 
 [node name="DownTarget" parent="Detector" unique_id=1981538189 instance=ExtResource("7_272bh")]
