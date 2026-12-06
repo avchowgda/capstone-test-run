@@ -12,7 +12,7 @@
 [ext_resource type="Script" uid="uid://b6j8yyujavg17" path="res://player_feedback_ui.gd" id="10_4c57u"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0xm2m"]
-size = Vector2(1170, 69)
+size = Vector2(1183.375, 100)
 
 [sub_resource type="Animation" id="Animation_272bh"]
 resource_name = "Mr smith song"
@@ -298,7 +298,7 @@ script = ExtResource("1_ig7tw")
 [node name="Area2D" type="Area2D" parent="Detector" unique_id=1029241159]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Detector/Area2D" unique_id=1232461974]
-position = Vector2(586, 587)
+position = Vector2(570.6875, 550.5)
 shape = SubResource("RectangleShape2D_0xm2m")
 
 [node name="DownTarget" parent="Detector" unique_id=1981538189 instance=ExtResource("7_272bh")]

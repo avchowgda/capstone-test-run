@@ -4,14 +4,26 @@
 [ext_resource type="Texture2D" uid="uid://ctdarqxixocm6" path="res://2x/arrowLeft.png" id="2_oi7xg"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_lx55q"]
-radius = 39.0
+radius = 14.0
 
 [node name="Arrow(Clicker)" unique_id=632823950 instance=ExtResource("1_oi7xg")]
 
 [node name="ArrowDown" parent="." index="0" unique_id=2135579936]
 texture = ExtResource("2_oi7xg")
 
-[node name="Left" type="Area2D" parent="." index="1" unique_id=263058335]
+[node name="Leftgood" type="Area2D" parent="." index="1" unique_id=263058335]
+position = Vector2(0, -28)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Left" index="0" unique_id=47748683]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Leftgood" index="0" unique_id=47748683]
+shape = SubResource("CircleShape2D_lx55q")
+
+[node name="Leftgreat" type="Area2D" parent="." index="2" unique_id=1549099399]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Leftgreat" index="0" unique_id=247463472]
+shape = SubResource("CircleShape2D_lx55q")
+
+[node name="Leftgood2" type="Area2D" parent="." index="3" unique_id=525466169]
+position = Vector2(0, 28)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Leftgood2" index="0" unique_id=1855852130]
 shape = SubResource("CircleShape2D_lx55q")

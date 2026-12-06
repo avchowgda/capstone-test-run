@@ -12,7 +12,11 @@ var Right: bool = false
 @onready var up_target: Node2D = $Detector/UpTarget
 @onready var right_target: Node2D = $Detector/RightTarget
 @onready var left_target: Node2D = $Detector/LeftTarget
-signal hit
+
+signal hit(indicator_text : String, score: int)
+
+@export var great_score : int =10
+@export var good_score : int = 5
 
 func _input(event: InputEvent) -> void:
 	if event.is_action_pressed("Down1"):
@@ -38,15 +42,24 @@ func _input(event: InputEvent) -> void:
 
 func _process(_delta: float) -> void:
 	for x in area_2d.get_overlapping_areas():
-		if Down == true and x.name.contains("Down"):
-			down_target.animation_player.play("Hit'")
-			hit.emit()
-		if Up == true and x.name.contains("Up"):
-			up_target.animation_player.play("Hit'")
-			hit.emit()
-		if Left == true and x.name.contains("Left"):
-			left_target.animation_player.play("Hit'")
-			hit.emit()
-		if Right == true and x.name.contains("Right"):
-			right_target.animation_player.play("Hit'")
-			hit.emit()
+		if x.get_parent().can_score == true:
+			if Down == true and x.name.contains("Down"):
+				down_target.animation_player.play("Hit'")
+				send_to_ui(x)
+			if Up == true and x.name.contains("Up"):
+				up_target.animation_player.play("Hit'")
+				send_to_ui(x)
+			if Left == true and x.name.contains("Left"):
+				left_target.animation_player.play("Hit'")
+				send_to_ui(x)
+			if Right == true and x.name.contains("Right"):
+				right_target.animation_player.play("Hit'")
+				send_to_ui(x)
+
+
+func send_to_ui(area: Area2D):
+	if area.name.contains("great"):
+		hit.emit("Great!",great_score)
+	else:
+		hit.emit("Good.",good_score)
+	area.get_parent().can_score = false

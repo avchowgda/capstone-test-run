@@ -11,10 +11,10 @@ func _ready() -> void:
 	main.hit.connect(succesful_hit)
 	
 
-func succesful_hit():
-	indicator.text = "Great!"
+func succesful_hit(indicator_text : String, points: int):
+	indicator.text = indicator_text
 	timer.start()
-	score = score + 10
+	score = score + points
 	score_label.text = "Score:" + str(score) 
 	await timer.timeout
 	indicator.text = ""
