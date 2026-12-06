@@ -60,6 +60,6 @@ func _process(_delta: float) -> void:
 func send_to_ui(area: Area2D):
 	if area.name.contains("great"):
 		hit.emit("Great!",great_score)
-	else:
+	elif area.name.contains("good"):
 		hit.emit("Good.",good_score)
 	area.get_parent().can_score = false

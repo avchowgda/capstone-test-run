@@ -17,9 +17,9 @@ position = Vector2(0, -28)
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Rightgood" index="0" unique_id=1878140673]
 shape = SubResource("CircleShape2D_dkml6")
 
-[node name="Rightgreat" type="Area2D" parent="." index="2" unique_id=622645690]
+[node name="Right2" type="Area2D" parent="." index="2" unique_id=622645690]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Rightgreat" index="0" unique_id=2133984579]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Right2" index="0" unique_id=2133984579]
 shape = SubResource("CircleShape2D_dkml6")
 
 [node name="Rightgood2" type="Area2D" parent="." index="3" unique_id=295944857]
