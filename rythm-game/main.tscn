@@ -9,6 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://bdvopip4fh1gt" path="res://target.tscn" id="7_272bh"]
 [ext_resource type="Script" uid="uid://dawpb58ba834h" path="res://garbage_collector.gd" id="8_5vw27"]
 [ext_resource type="FontFile" uid="uid://qwsp5l6c3uqb" path="res://Font/Barriecito-Regular.ttf" id="9_kek77"]
+[ext_resource type="Script" uid="uid://b6j8yyujavg17" path="res://player_feedback_ui.gd" id="10_4c57u"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0xm2m"]
 size = Vector2(1170, 69)
@@ -301,28 +302,28 @@ position = Vector2(586, 587)
 shape = SubResource("RectangleShape2D_0xm2m")
 
 [node name="DownTarget" parent="Detector" unique_id=1981538189 instance=ExtResource("7_272bh")]
-position = Vector2(122, 586)
+position = Vector2(200, 550)
 
 [node name="UpTarget" parent="Detector" unique_id=1097544517 instance=ExtResource("7_272bh")]
-position = Vector2(350, 589)
+position = Vector2(400, 550)
 
 [node name="RightTarget" parent="Detector" unique_id=1841983396 instance=ExtResource("7_272bh")]
-position = Vector2(632, 588)
+position = Vector2(800, 550)
 
 [node name="LeftTarget" parent="Detector" unique_id=542231384 instance=ExtResource("7_272bh")]
-position = Vector2(912, 588)
+position = Vector2(600, 550)
 
 [node name="ArrowGenerator" parent="." unique_id=801273691 instance=ExtResource("2_0xm2m")]
-position = Vector2(125, 4)
+position = Vector2(200, -10)
 
 [node name="ArrowGeneratorRight" parent="." unique_id=61200260 instance=ExtResource("3_lquwl")]
-position = Vector2(657, 12)
+position = Vector2(800, -10)
 
 [node name="ArrowGeneratorLeft" parent="." unique_id=790667679 instance=ExtResource("4_7mycd")]
-position = Vector2(937, 14)
+position = Vector2(600, -10)
 
 [node name="ArrowGeneratorUp" parent="." unique_id=1242904232 instance=ExtResource("5_272bh")]
-position = Vector2(369, 9)
+position = Vector2(400, -10)
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer" parent="." unique_id=488850050]
 
@@ -351,15 +352,19 @@ theme_override_constants/margin_top = 10
 theme_override_constants/margin_right = 10
 theme_override_constants/margin_bottom = 10
 
-[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/MarginContainer" unique_id=1012818071]
+[node name="PlayerFeedbackUI" type="VBoxContainer" parent="CanvasLayer/MarginContainer" unique_id=1012818071]
 layout_mode = 2
+script = ExtResource("10_4c57u")
 
-[node name="Indicator" type="Label" parent="CanvasLayer/MarginContainer/VBoxContainer" unique_id=627517944]
+[node name="Indicator" type="Label" parent="CanvasLayer/MarginContainer/PlayerFeedbackUI" unique_id=627517944]
 layout_mode = 2
 text = "nsad"
 horizontal_alignment = 2
 
-[node name="Score" type="Label" parent="CanvasLayer/MarginContainer/VBoxContainer" unique_id=2046643077]
+[node name="Timer" type="Timer" parent="CanvasLayer/MarginContainer/PlayerFeedbackUI/Indicator" unique_id=1257943439]
+wait_time = 0.3
+
+[node name="Score" type="Label" parent="CanvasLayer/MarginContainer/PlayerFeedbackUI" unique_id=2046643077]
 layout_mode = 2
 text = "Score: 0"
 horizontal_alignment = 2

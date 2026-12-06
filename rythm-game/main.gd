@@ -12,7 +12,7 @@ var Right: bool = false
 @onready var up_target: Node2D = $Detector/UpTarget
 @onready var right_target: Node2D = $Detector/RightTarget
 @onready var left_target: Node2D = $Detector/LeftTarget
-
+signal hit
 
 func _input(event: InputEvent) -> void:
 	if event.is_action_pressed("Down1"):
@@ -38,11 +38,15 @@ func _input(event: InputEvent) -> void:
 
 func _process(_delta: float) -> void:
 	for x in area_2d.get_overlapping_areas():
-		if Down == true and x.name == "Down":
+		if Down == true and x.name.contains("Down"):
 			down_target.animation_player.play("Hit'")
-		if Up == true and x.name == "Up":
+			hit.emit()
+		if Up == true and x.name.contains("Up"):
 			up_target.animation_player.play("Hit'")
-		if Left == true and x.name == "Left":
+			hit.emit()
+		if Left == true and x.name.contains("Left"):
 			left_target.animation_player.play("Hit'")
-		if Right == true and x.name == "Right":
+			hit.emit()
+		if Right == true and x.name.contains("Right"):
 			right_target.animation_player.play("Hit'")
+			hit.emit()
