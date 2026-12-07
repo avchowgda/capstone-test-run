@@ -14,6 +14,10 @@ config/name="Rythm game"
 run/main_scene="uid://dxmrx4kpc8uy2"
 config/features=PackedStringArray("4.6", "Forward Plus")
 
+[autoload]
+
+Global="*uid://dcbnyvxfywr5t"
+
 [input]
 
 Down1={

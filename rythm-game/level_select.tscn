@@ -40,6 +40,7 @@ layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_bottom = -56.0
 grow_horizontal = 2
 grow_vertical = 2
 
@@ -51,17 +52,17 @@ layout_mode = 2
 theme_override_font_sizes/font_size = 100
 text = "Level Select"
 
-[node name="Button" type="Button" parent="CenterContainer/VBoxContainer" unique_id=1583958731]
+[node name="Song 1" type="Button" parent="CenterContainer/VBoxContainer" unique_id=1583958731]
 layout_mode = 2
 theme_override_font_sizes/font_size = 30
 text = "Song 1
 "
 
-[node name="Button2" type="Button" parent="CenterContainer/VBoxContainer" unique_id=114078197]
+[node name="Song 2" type="Button" parent="CenterContainer/VBoxContainer" unique_id=225076351]
 layout_mode = 2
 theme_override_font_sizes/font_size = 30
 text = "Song 2
-
 "
 
-[connection signal="pressed" from="CenterContainer/VBoxContainer/Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="CenterContainer/VBoxContainer/Song 1" to="." method="_on_button_pressed" binds= ["Mr smith song"]]
+[connection signal="pressed" from="CenterContainer/VBoxContainer/Song 2" to="." method="_on_button_pressed" binds= ["1000 Handz"]]

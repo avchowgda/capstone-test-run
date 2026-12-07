@@ -12,11 +12,19 @@ var Right: bool = false
 @onready var up_target: Node2D = $Detector/UpTarget
 @onready var right_target: Node2D = $Detector/RightTarget
 @onready var left_target: Node2D = $Detector/LeftTarget
+@onready var animation_player: AnimationPlayer = $AnimationPlayer
 
 signal hit(indicator_text : String, score: int)
 
 @export var great_score : int =10
 @export var good_score : int = 5
+
+
+func _ready():
+	animation_player.play(Global.level)
+
+
+
 
 func _input(event: InputEvent) -> void:
 	if event.is_action_pressed("Down1"):
