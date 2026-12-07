@@ -6,12 +6,24 @@ var Left: bool = false
 var Right: bool = false
 
 @onready var area_2d: Area2D = $Detector/Area2D
-@onready var arrow_generator: Node2D = $dddddArrowGenerator
+@onready var arrow_generator: Node2D = $ArrowGenerator
 @onready var arrow_generator_up: Node2D = $ArrowGeneratorUp
 @onready var down_target: Node2D = $Detector/DownTarget
 @onready var up_target: Node2D = $Detector/UpTarget
 @onready var right_target: Node2D = $Detector/RightTarget
 @onready var left_target: Node2D = $Detector/LeftTarget
+@onready var animation_player: AnimationPlayer = $AnimationPlayer
+
+signal hit(indicator_text : String, score: int)
+
+@export var great_score : int =10
+@export var good_score : int = 5
+
+
+func _ready():
+	animation_player.play(Global.level)
+
+
 
 
 func _input(event: InputEvent) -> void:
@@ -38,11 +50,24 @@ func _input(event: InputEvent) -> void:
 
 func _process(_delta: float) -> void:
 	for x in area_2d.get_overlapping_areas():
-		if Down == true and x.name == "Down":
-			down_target.animation_player.play("Hit'")
-		if Up == true and x.name == "Up":
-			up_target.animation_player.play("Hit'")
-		if Left == true and x.name == "Left":
-			left_target.animation_player.play("Hit'")
-		if Right == true and x.name == "Right":
-			right_target.animation_player.play("Hit'")
+		if x.get_parent().can_score == true:
+			if Down == true and x.name.contains("Down"):
+				down_target.animation_player.play("Hit'")
+				send_to_ui(x)
+			if Up == true and x.name.contains("Up"):
+				up_target.animation_player.play("Hit'")
+				send_to_ui(x)
+			if Left == true and x.name.contains("Left"):
+				left_target.animation_player.play("Hit'")
+				send_to_ui(x)
+			if Right == true and x.name.contains("Right"):
+				right_target.animation_player.play("Hit'")
+				send_to_ui(x)
+
+
+func send_to_ui(area: Area2D):
+	if area.name.contains("great"):
+		hit.emit("Great!",great_score)
+	elif area.name.contains("good"):
+		hit.emit("Good.",good_score)
+	area.get_parent().can_score = false

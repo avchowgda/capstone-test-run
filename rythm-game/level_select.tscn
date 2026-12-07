@@ -1,0 +1,68 @@
+[gd_scene format=3 uid="uid://dxmrx4kpc8uy2"]
+
+[ext_resource type="Texture2D" uid="uid://bl2qug4rrf74k" path="res://RHTYHM GAMEE MAINSCREEN.png" id="1_il3u1"]
+[ext_resource type="FontFile" uid="uid://qwsp5l6c3uqb" path="res://Font/Barriecito-Regular.ttf" id="2_vomi7"]
+[ext_resource type="Script" uid="uid://cl3m0c5xsyog8" path="res://level_select.gd" id="2_wevku"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vomi7"]
+bg_color = Color(0.9619431, 0.4056188, 1.92523e-07, 1)
+
+[sub_resource type="Theme" id="Theme_wevku"]
+Button/colors/font_color = Color(0.875, 0.875, 0.875, 1)
+Button/colors/font_outline_color = Color(0, 0, 0, 1)
+Button/constants/outline_size = 15
+Button/font_sizes/font_size = 25
+Button/fonts/font = ExtResource("2_vomi7")
+Button/styles/normal = SubResource("StyleBoxFlat_vomi7")
+Label/colors/font_color = Color(1, 1, 1, 1)
+Label/colors/font_outline_color = Color(0, 0, 0, 1)
+Label/constants/outline_size = 15
+Label/font_sizes/font_size = 50
+Label/fonts/font = ExtResource("2_vomi7")
+
+[node name="LevelSelect" type="Control" unique_id=314631755]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_wevku")
+script = ExtResource("2_wevku")
+
+[node name="Background" type="Sprite2D" parent="." unique_id=730538375]
+position = Vector2(576.5, 324)
+scale = Vector2(0.5994792, 0.6)
+texture = ExtResource("1_il3u1")
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1905330712]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = -56.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=1852958821]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CenterContainer/VBoxContainer" unique_id=1176803271]
+layout_mode = 2
+theme_override_font_sizes/font_size = 100
+text = "Level Select"
+
+[node name="Song 1" type="Button" parent="CenterContainer/VBoxContainer" unique_id=1583958731]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Song 1
+"
+
+[node name="Song 2" type="Button" parent="CenterContainer/VBoxContainer" unique_id=225076351]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Song 2
+"
+
+[connection signal="pressed" from="CenterContainer/VBoxContainer/Song 1" to="." method="_on_button_pressed" binds= ["Mr smith song"]]
+[connection signal="pressed" from="CenterContainer/VBoxContainer/Song 2" to="." method="_on_button_pressed" binds= ["1000 Handz"]]
