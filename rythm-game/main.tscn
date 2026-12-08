@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dnw6dkw08sw3w" path="res://main.gd" id="1_ig7tw"]
 [ext_resource type="PackedScene" uid="uid://cbr1eeta3p26r" path="res://arrow_generator.tscn" id="2_0xm2m"]
-[ext_resource type="Texture2D" uid="uid://b2u076yhmh6r" path="res://PNG/summer8/Summer8.png" id="2_efxa6"]
+[ext_resource type="Texture2D" uid="uid://buql7ssudy2js" path="res://PNG/summer7/1.png" id="2_dg77c"]
 [ext_resource type="PackedScene" uid="uid://btlbxj6vw8oal" path="res://arrow_generator_right.tscn" id="3_lquwl"]
 [ext_resource type="PackedScene" uid="uid://c1ve1kd21d414" path="res://arrow_generator_left.tscn" id="4_7mycd"]
 [ext_resource type="PackedScene" uid="uid://u0kxwyfp3qyr" path="res://arrow_generator_up.tscn" id="5_272bh"]
@@ -605,8 +605,8 @@ script = ExtResource("1_ig7tw")
 
 [node name="Background" type="Sprite2D" parent="." unique_id=487632263]
 position = Vector2(593, 340)
-scale = Vector2(0.5225694, 0.52391976)
-texture = ExtResource("2_efxa6")
+scale = Vector2(0.5225694, 0.5239197)
+texture = ExtResource("2_dg77c")
 
 [node name="Detector" type="Node2D" parent="." unique_id=1295504535]
 

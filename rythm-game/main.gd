@@ -5,6 +5,8 @@ var Up: bool = false
 var Left: bool = false
 var Right: bool = false
 
+signal hit(indicator_text : String, score: int)
+
 @onready var area_2d: Area2D = $Detector/Area2D
 @onready var arrow_generator: Node2D = $ArrowGenerator
 @onready var arrow_generator_up: Node2D = $ArrowGeneratorUp
@@ -15,20 +17,20 @@ var Right: bool = false
 @onready var animation_player: AnimationPlayer = $AnimationPlayer
 @onready var timer: Timer = $Timer
 @onready var indicator: Label = $CanvasLayer/MarginContainer/PlayerFeedbackUI/Indicator
-
-signal hit(indicator_text : String, score: int)
+@onready var background: Sprite2D = $Background
 
 @export var great_score : int =10
 @export var good_score : int = 5
 
+var backgrounds: Dictionary = {
+	"1000 Handz": preload("res://PNG/summer8/Summer8.png"),
+	"Mr smith song": preload("res://PNG/summer7/Summer7.png"),
+}
 
 func _ready():
 	animation_player.play(Global.level)
-	indicator.text = $AnimationPlayer.current_animation
-
-
-
-
+	background.texture = backgrounds[Global.level]
+	indicator.text = animation_player.current_animation
 
 func _input(event: InputEvent) -> void:
 	if event.is_action_pressed("Down1"):
@@ -67,7 +69,6 @@ func _process(_delta: float) -> void:
 			if Right == true and x.name.contains("Right"):
 				right_target.animation_player.play("Hit'")
 				send_to_ui(x)
-
 
 func send_to_ui(area: Area2D):
 	if area.name.contains("great"):
