@@ -55,13 +55,14 @@ text = "Level Select"
 [node name="Song 1" type="Button" parent="CenterContainer/VBoxContainer" unique_id=1583958731]
 layout_mode = 2
 theme_override_font_sizes/font_size = 30
-text = "Song 1
+text = "Mr Smith
+
 "
 
 [node name="Song 2" type="Button" parent="CenterContainer/VBoxContainer" unique_id=225076351]
 layout_mode = 2
 theme_override_font_sizes/font_size = 30
-text = "Song 2
+text = "1000 Handz
 "
 
 [connection signal="pressed" from="CenterContainer/VBoxContainer/Song 1" to="." method="_on_button_pressed" binds= ["Mr smith song"]]
