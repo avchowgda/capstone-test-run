@@ -13,6 +13,8 @@ var Right: bool = false
 @onready var right_target: Node2D = $Detector/RightTarget
 @onready var left_target: Node2D = $Detector/LeftTarget
 @onready var animation_player: AnimationPlayer = $AnimationPlayer
+@onready var timer: Timer = $Timer
+@onready var indicator: Label = $CanvasLayer/MarginContainer/PlayerFeedbackUI/Indicator
 
 signal hit(indicator_text : String, score: int)
 
@@ -21,7 +23,11 @@ signal hit(indicator_text : String, score: int)
 
 
 func _ready():
+	timer.start()
+	await timer.timeout
 	animation_player.play(Global.level)
+	indicator.text = $AnimationPlayer.current_animation
+
 
 
 
