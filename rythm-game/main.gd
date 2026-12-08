@@ -1,10 +1,5 @@
 extends Node2D
 
-var Down: bool = false
-var Up: bool = false
-var Left: bool = false
-var Right: bool = false
-
 signal hit(indicator_text : String, score: int)
 
 @onready var area_2d: Area2D = $Detector/Area2D
@@ -15,7 +10,6 @@ signal hit(indicator_text : String, score: int)
 @onready var right_target: Node2D = $Detector/RightTarget
 @onready var left_target: Node2D = $Detector/LeftTarget
 @onready var animation_player: AnimationPlayer = $AnimationPlayer
-@onready var timer: Timer = $Timer
 @onready var indicator: Label = $CanvasLayer/MarginContainer/PlayerFeedbackUI/Indicator
 @onready var background: Sprite2D = $Background
 
@@ -25,6 +19,12 @@ signal hit(indicator_text : String, score: int)
 var backgrounds: Dictionary = {
 	"1000 Handz": preload("res://PNG/summer8/Summer8.png"),
 	"Mr smith song": preload("res://PNG/summer7/Summer7.png"),
+	"Song 3" : preload("res://PNG/summer6/Summer6.png"),
+	"Song 4" : preload("res://PNG/summer5/Summer5.png"),
+	"Song 5" : preload("res://PNG/summer 4/Summer4.png"),
+	"Song 6" : preload("res://PNG/summer 3/Summer3.png"),
+	"Song 7" : preload("res://PNG/summer 2/Summer2.png"),
+	"Song 8" : preload("res://PNG/summer 1/Summer1.png"),
 }
 
 func _ready():
@@ -33,22 +33,6 @@ func _ready():
 	indicator.text = animation_player.current_animation
 
 func _input(event: InputEvent) -> void:
-	if event.is_action_pressed("Down1"):
-		Down= true
-	else:
-		Down = false
-	if event.is_action_pressed("Up2"):
-		Up= true
-	else:
-		Up = false
-	if event.is_action_pressed("Left3"):
-		Left= true
-	else:
-		Left = false
-	if event.is_action_pressed("Right4"):
-		Right= true
-	else:
-		Right = false
 	if event.is_action_pressed("ui_test_up"):
 		arrow_generator_up.make_arrow()
 	if event.is_action_pressed("ui_test_down"):
@@ -57,16 +41,16 @@ func _input(event: InputEvent) -> void:
 func _process(_delta: float) -> void:
 	for x in area_2d.get_overlapping_areas():
 		if x.get_parent().can_score == true:
-			if Down == true and x.name.contains("Down"):
+			if Input.is_action_pressed("Down1") and x.name.contains("Down"):
 				down_target.animation_player.play("Hit'")
 				send_to_ui(x)
-			if Up == true and x.name.contains("Up"):
+			if Input.is_action_pressed("Up2") and x.name.contains("Up"):
 				up_target.animation_player.play("Hit'")
 				send_to_ui(x)
-			if Left == true and x.name.contains("Left"):
+			if Input.is_action_pressed("Left3") and x.name.contains("Left"):
 				left_target.animation_player.play("Hit'")
 				send_to_ui(x)
-			if Right == true and x.name.contains("Right"):
+			if Input.is_action_pressed("Right4") and x.name.contains("Right"):
 				right_target.animation_player.play("Hit'")
 				send_to_ui(x)
 
