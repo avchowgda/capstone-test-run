@@ -23,8 +23,6 @@ signal hit(indicator_text : String, score: int)
 
 
 func _ready():
-	timer.start()
-	await timer.timeout
 	animation_player.play(Global.level)
 	indicator.text = $AnimationPlayer.current_animation
 
