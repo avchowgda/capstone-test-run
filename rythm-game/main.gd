@@ -32,7 +32,7 @@ func _ready():
 	background.texture = backgrounds[Global.level]
 	indicator.text = animation_player.current_animation
 
-@onready var Four: Dictionary = {
+var Four: Dictionary = {
 	"Down": {"Action" :"Down1", "Target": down_target},
 	"Up" :{"Action" :"Up2", "Target": up_target},
 	"Left": {"Action" :"Left3", "Target": left_target},
