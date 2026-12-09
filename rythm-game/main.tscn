@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dnw6dkw08sw3w" path="res://main.gd" id="1_ig7tw"]
 [ext_resource type="PackedScene" uid="uid://cbr1eeta3p26r" path="res://arrow_generator.tscn" id="2_0xm2m"]
-[ext_resource type="Texture2D" uid="uid://b2u076yhmh6r" path="res://PNG/summer8/Summer8.png" id="2_efxa6"]
+[ext_resource type="Texture2D" uid="uid://buql7ssudy2js" path="res://PNG/summer7/1.png" id="2_dg77c"]
 [ext_resource type="PackedScene" uid="uid://btlbxj6vw8oal" path="res://arrow_generator_right.tscn" id="3_lquwl"]
 [ext_resource type="PackedScene" uid="uid://c1ve1kd21d414" path="res://arrow_generator_left.tscn" id="4_7mycd"]
 [ext_resource type="PackedScene" uid="uid://u0kxwyfp3qyr" path="res://arrow_generator_up.tscn" id="5_272bh"]
@@ -19,6 +19,7 @@ size = Vector2(1183.375, 30)
 [sub_resource type="Animation" id="Animation_ycdy4"]
 resource_name = "1000 Handz"
 length = 200.0
+step = 0.0333
 tracks/0/type = "audio"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -27,11 +28,11 @@ tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
 "clips": [{
-"end_offset": 0.0,
+"end_offset": 92.09225,
 "start_offset": 0.0,
 "stream": ExtResource("8_dg77c")
 }],
-"times": PackedFloat32Array(0.06666672)
+"times": PackedFloat32Array(0.8666666)
 }
 tracks/0/use_blend = true
 tracks/1/type = "method"
@@ -41,9 +42,63 @@ tracks/1/path = NodePath("ArrowGenerator")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
-"times": PackedFloat32Array(0.13333334, 0.6666667, 1.5333333, 1.8126941, 2.5666666, 3.3, 4.133333),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1),
+"times": PackedFloat32Array(1.2333332, 1.7666667, 2.6333332, 2.912694, 3.6666665, 4.1666665, 4.733333, 5.733333, 6.9666667, 8.033334, 9.200001, 11.533334, 13.566667, 14.466667, 15.166667, 17.433332, 19.433332, 20.499998, 23.466665, 24.933332, 25.20533, 25.473053, 25.781517, 25.966667, 26.333332),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
 "values": [{
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
 "args": [],
 "method": &"make_arrow"
 }, {
@@ -73,9 +128,69 @@ tracks/2/path = NodePath("ArrowGeneratorUp")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
-"times": PackedFloat32Array(0.26666668, 1.1333333, 2.5666666, 3.3),
-"transitions": PackedFloat32Array(1, 1, 1, 1),
+"times": PackedFloat32Array(1.3666666, 2.2333333, 3.6666665, 4.1666665, 5.233333, 6.3333325, 7.6333327, 8.566667, 11.366667, 12.433333, 16.266666, 16.538664, 16.806385, 17.114851, 17.3, 17.666666, 19.899998, 20.733332, 24.133333, 25.166666, 25.43866, 25.706383, 26.01485, 26.199997),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
 "values": [{
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
 "args": [],
 "method": &"make_arrow"
 }, {
@@ -96,9 +211,45 @@ tracks/3/path = NodePath("ArrowGeneratorLeft")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
 tracks/3/keys = {
-"times": PackedFloat32Array(0.4, 1.1333333, 3.9333334),
-"transitions": PackedFloat32Array(1, 1, 1),
+"times": PackedFloat32Array(1.4999999, 2.2333333, 4.5333333, 5.233333, 9.633334, 10.6, 12, 16.5, 16.771994, 17.039717, 17.348185, 17.53333, 21.466665, 22.799997, 23.199999),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
 "values": [{
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
 "args": [],
 "method": &"make_arrow"
 }, {
@@ -116,9 +267,48 @@ tracks/4/path = NodePath("ArrowGeneratorRight")
 tracks/4/interp = 1
 tracks/4/loop_wrap = true
 tracks/4/keys = {
-"times": PackedFloat32Array(0.6666667, 2.127645, 3.0666666, 4.5),
-"transitions": PackedFloat32Array(1, 1, 1, 1),
+"times": PackedFloat32Array(1.7666667, 3.227645, 4.1666665, 5.1, 7.266666, 8.8, 10.366667, 12.966667, 13.233334, 14.066667, 14.966667, 15.666667, 18.366665, 20.133331, 20.966665, 21.766665, 22.766665),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
 "values": [{
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
 "args": [],
 "method": &"make_arrow"
 }, {
@@ -144,11 +334,11 @@ tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
 "clips": [{
-"end_offset": 0.0,
+"end_offset": 77.30183,
 "start_offset": 0.0,
 "stream": ExtResource("6_7mycd")
 }],
-"times": PackedFloat32Array(0.06666667)
+"times": PackedFloat32Array(0.8666667)
 }
 tracks/0/use_blend = true
 tracks/1/type = "method"
@@ -158,7 +348,7 @@ tracks/1/path = NodePath("ArrowGenerator")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
-"times": PackedFloat32Array(1.7666667, 4.9666667, 8.333333, 8.9, 10.4, 15.266666, 16.2, 19.233332, 20.966667, 24.395494, 25.355566, 26.28858, 30.017286, 30.456356, 30.978846, 33.683952),
+"times": PackedFloat32Array(2.5666668, 5.7666664, 9.133333, 9.7, 11.2, 16.066668, 17.000002, 20.033333, 21.766668, 25.195496, 26.155567, 27.088581, 30.817287, 31.256357, 31.778847, 34.48395),
 "transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
 "values": [{
 "args": [],
@@ -217,7 +407,7 @@ tracks/2/path = NodePath("ArrowGeneratorRight")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
-"times": PackedFloat32Array(1.3333334, 4.4, 6.9333334, 10.266666, 10.766666, 15.166667, 17.363937, 18.766666, 19.199999, 19.666666, 23.433332, 23.8, 24.866667, 25.803413, 26.680447, 30.017286, 31.403368, 33.683952),
+"times": PackedFloat32Array(2.1333334, 5.2, 7.733333, 11.066667, 11.566667, 15.966667, 18.163939, 19.566668, 20, 20.466667, 24.233334, 24.6, 25.666668, 26.603415, 27.480448, 30.817287, 32.20337, 34.48395),
 "transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
 "values": [{
 "args": [],
@@ -282,7 +472,7 @@ tracks/3/path = NodePath("ArrowGeneratorLeft")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
 tracks/3/keys = {
-"times": PackedFloat32Array(1, 4.766667, 8.633333, 10.5, 12.2, 12.933333, 15.366667, 16.166666, 16.866667, 18.766666, 23.133333, 27.226261, 28.137505, 29.084515, 30.017286, 30.978846, 34.183952),
+"times": PackedFloat32Array(1.8, 5.5666666, 9.433333, 11.3, 13, 13.733334, 16.166668, 16.966667, 17.666668, 19.566668, 23.933334, 28.026262, 28.937506, 29.884516, 30.817287, 31.778847, 34.98395),
 "transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
 "values": [{
 "args": [],
@@ -344,7 +534,7 @@ tracks/4/path = NodePath("ArrowGeneratorUp")
 tracks/4/interp = 1
 tracks/4/loop_wrap = true
 tracks/4/keys = {
-"times": PackedFloat32Array(0.7, 6.733333, 7.2, 11.066667, 15.6, 17.815619, 20.133333, 20.577417, 22.457546, 22.933332, 27.697433, 28.594683, 29.527697, 30.978846, 34.183952),
+"times": PackedFloat32Array(1.5, 7.533333, 7.9999995, 11.866667, 16.400002, 18.61562, 20.933334, 21.377419, 23.257547, 23.733334, 28.497435, 29.394684, 30.327698, 31.778847, 34.98395),
 "transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
 "values": [{
 "args": [],
@@ -415,8 +605,8 @@ script = ExtResource("1_ig7tw")
 
 [node name="Background" type="Sprite2D" parent="." unique_id=487632263]
 position = Vector2(593, 340)
-scale = Vector2(0.5225694, 0.52391976)
-texture = ExtResource("2_efxa6")
+scale = Vector2(0.5225694, 0.5239197)
+texture = ExtResource("2_dg77c")
 
 [node name="Detector" type="Node2D" parent="." unique_id=1295504535]
 
@@ -482,7 +672,8 @@ script = ExtResource("10_4c57u")
 
 [node name="Indicator" type="Label" parent="CanvasLayer/MarginContainer/PlayerFeedbackUI" unique_id=627517944]
 layout_mode = 2
-text = "Mr Smith"
+text = "
+"
 horizontal_alignment = 2
 
 [node name="Timer" type="Timer" parent="CanvasLayer/MarginContainer/PlayerFeedbackUI/Indicator" unique_id=1257943439]
