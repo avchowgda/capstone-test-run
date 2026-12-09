@@ -45,9 +45,30 @@ tracks/1/path = NodePath("ArrowGenerator")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
-"times": PackedFloat32Array(1.2333332, 1.7666667, 2.6333332, 2.912694, 3.6666665, 4.1666665, 4.733333, 5.733333, 6.9666667, 8.033334, 9.200001, 11.533334, 13.566667, 14.466667, 15.166667, 17.433332, 19.433332, 20.499998, 23.466665, 24.933332, 25.20533, 25.473053, 25.781517, 25.966667, 26.333332),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"times": PackedFloat32Array(1.2333332, 1.7666667, 2.6333332, 2.912694, 3.6666665, 4.1666665, 4.733333, 5.733333, 6.9666667, 8.033334, 9.200001, 11.533334, 13.566667, 14.466667, 15.166667, 17.433332, 19.433332, 20.499998, 23.466665, 24.385149, 24.657146, 24.92487, 25.233334, 25.418484, 25.785149, 29.851816, 30.651817, 32.38515, 33.566666, 34.566666, 35.5, 38.866665),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
 "values": [{
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
 "args": [],
 "method": &"make_arrow"
 }, {
@@ -131,7 +152,212 @@ tracks/2/path = NodePath("ArrowGeneratorUp")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
-"times": PackedFloat32Array(1.3666666, 2.2333333, 3.6666665, 4.1666665, 5.233333, 6.3333325, 7.6333327, 8.566667, 11.366667, 12.433333, 16.266666, 16.538664, 16.806385, 17.114851, 17.3, 17.666666, 19.899998, 20.733332, 24.133333, 25.166666, 25.43866, 25.706383, 26.01485, 26.199997),
+"times": PackedFloat32Array(1.3666666, 2.2333333, 3.6666665, 4.1666665, 5.233333, 6.3333325, 7.6333327, 8.566667, 11.366667, 12.433333, 16.2, 16.471998, 16.73972, 17.048185, 17.233334, 17.666666, 19.899998, 20.733332, 24.133333, 24.618483, 24.890476, 25.1582, 25.466667, 25.651814, 28.618483, 28.918484, 31.651817, 32.38515, 33.033333, 33.966667, 34.966667, 35.9, 37.066666, 38.13333, 38.866665),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"values": [{
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}]
+}
+tracks/3/type = "method"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("ArrowGeneratorLeft")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(1.4999999, 2.2333333, 4.5333333, 5.233333, 9.633334, 10.6, 12, 16.433334, 16.705328, 16.973051, 17.281519, 17.53333, 21.466665, 22.799997, 23.199999, 26.385149, 27.118483, 28.051817, 28.918484, 32.38515, 32.751816, 32.851818, 36.333332, 36.93333, 37.566666, 38.866665),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"values": [{
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}]
+}
+tracks/4/type = "method"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("ArrowGeneratorRight")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(1.7666667, 3.227645, 4.1666665, 5.1, 7.266666, 8.8, 10.366667, 12.966667, 13.233334, 14.066667, 14.966667, 15.666667, 18.366665, 20.133331, 20.966665, 21.766665, 22.766665, 26.78515, 27.651817, 29.351816, 32.418484, 32.651817, 36.733334, 38.866665),
 "transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
 "values": [{
 "args": [],
@@ -207,124 +433,6 @@ tracks/2/keys = {
 "method": &"make_arrow"
 }]
 }
-tracks/3/type = "method"
-tracks/3/imported = false
-tracks/3/enabled = true
-tracks/3/path = NodePath("ArrowGeneratorLeft")
-tracks/3/interp = 1
-tracks/3/loop_wrap = true
-tracks/3/keys = {
-"times": PackedFloat32Array(1.4999999, 2.2333333, 4.5333333, 5.233333, 9.633334, 10.6, 12, 16.5, 16.771994, 17.039717, 17.348185, 17.53333, 21.466665, 22.799997, 23.199999),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
-"values": [{
-"args": [],
-"method": &"make_arrow"
-}, {
-"args": [],
-"method": &"make_arrow"
-}, {
-"args": [],
-"method": &"make_arrow"
-}, {
-"args": [],
-"method": &"make_arrow"
-}, {
-"args": [],
-"method": &"make_arrow"
-}, {
-"args": [],
-"method": &"make_arrow"
-}, {
-"args": [],
-"method": &"make_arrow"
-}, {
-"args": [],
-"method": &"make_arrow"
-}, {
-"args": [],
-"method": &"make_arrow"
-}, {
-"args": [],
-"method": &"make_arrow"
-}, {
-"args": [],
-"method": &"make_arrow"
-}, {
-"args": [],
-"method": &"make_arrow"
-}, {
-"args": [],
-"method": &"make_arrow"
-}, {
-"args": [],
-"method": &"make_arrow"
-}, {
-"args": [],
-"method": &"make_arrow"
-}]
-}
-tracks/4/type = "method"
-tracks/4/imported = false
-tracks/4/enabled = true
-tracks/4/path = NodePath("ArrowGeneratorRight")
-tracks/4/interp = 1
-tracks/4/loop_wrap = true
-tracks/4/keys = {
-"times": PackedFloat32Array(1.7666667, 3.227645, 4.1666665, 5.1, 7.266666, 8.8, 10.366667, 12.966667, 13.233334, 14.066667, 14.966667, 15.666667, 18.366665, 20.133331, 20.966665, 21.766665, 22.766665),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
-"values": [{
-"args": [],
-"method": &"make_arrow"
-}, {
-"args": [],
-"method": &"make_arrow"
-}, {
-"args": [],
-"method": &"make_arrow"
-}, {
-"args": [],
-"method": &"make_arrow"
-}, {
-"args": [],
-"method": &"make_arrow"
-}, {
-"args": [],
-"method": &"make_arrow"
-}, {
-"args": [],
-"method": &"make_arrow"
-}, {
-"args": [],
-"method": &"make_arrow"
-}, {
-"args": [],
-"method": &"make_arrow"
-}, {
-"args": [],
-"method": &"make_arrow"
-}, {
-"args": [],
-"method": &"make_arrow"
-}, {
-"args": [],
-"method": &"make_arrow"
-}, {
-"args": [],
-"method": &"make_arrow"
-}, {
-"args": [],
-"method": &"make_arrow"
-}, {
-"args": [],
-"method": &"make_arrow"
-}, {
-"args": [],
-"method": &"make_arrow"
-}, {
-"args": [],
-"method": &"make_arrow"
-}]
-}
 
 [sub_resource type="Animation" id="Animation_272bh"]
 resource_name = "Mr smith song"
@@ -337,7 +445,7 @@ tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
 "clips": [{
-"end_offset": 77.30183,
+"end_offset": 77.772385,
 "start_offset": 0.0,
 "stream": ExtResource("6_7mycd")
 }],
@@ -351,66 +459,7 @@ tracks/1/path = NodePath("ArrowGenerator")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
-"times": PackedFloat32Array(2.5666668, 5.7666664, 9.133333, 9.7, 11.2, 16.066668, 17.000002, 20.033333, 21.766668, 25.195496, 26.155567, 27.088581, 30.817287, 31.256357, 31.778847, 34.48395),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
-"values": [{
-"args": [],
-"method": &"make_arrow"
-}, {
-"args": [],
-"method": &"make_arrow"
-}, {
-"args": [],
-"method": &"make_arrow"
-}, {
-"args": [],
-"method": &"make_arrow"
-}, {
-"args": [],
-"method": &"make_arrow"
-}, {
-"args": [],
-"method": &"make_arrow"
-}, {
-"args": [],
-"method": &"make_arrow"
-}, {
-"args": [],
-"method": &"make_arrow"
-}, {
-"args": [],
-"method": &"make_arrow"
-}, {
-"args": [],
-"method": &"make_arrow"
-}, {
-"args": [],
-"method": &"make_arrow"
-}, {
-"args": [],
-"method": &"make_arrow"
-}, {
-"args": [],
-"method": &"make_arrow"
-}, {
-"args": [],
-"method": &"make_arrow"
-}, {
-"args": [],
-"method": &"make_arrow"
-}, {
-"args": [],
-"method": &"make_arrow"
-}]
-}
-tracks/2/type = "method"
-tracks/2/imported = false
-tracks/2/enabled = true
-tracks/2/path = NodePath("ArrowGeneratorRight")
-tracks/2/interp = 1
-tracks/2/loop_wrap = true
-tracks/2/keys = {
-"times": PackedFloat32Array(2.1333334, 5.2, 7.733333, 11.066667, 11.566667, 15.966667, 18.163939, 19.566668, 20, 20.466667, 24.233334, 24.6, 25.666668, 26.603415, 27.480448, 30.817287, 32.20337, 34.48395),
+"times": PackedFloat32Array(2.5666668, 5.7666664, 9.133333, 9.7, 11.2, 16.066668, 17.000002, 20.033333, 21.766668, 25.195496, 26.155567, 27.088581, 30.817287, 31.256357, 31.778847, 34.48395, 36.1, 37.533337),
 "transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
 "values": [{
 "args": [],
@@ -468,6 +517,80 @@ tracks/2/keys = {
 "method": &"make_arrow"
 }]
 }
+tracks/2/type = "method"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("ArrowGeneratorRight")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(2.1333334, 5.2, 7.733333, 11.066667, 11.566667, 15.966667, 18.163939, 19.566668, 20, 20.466667, 24.233334, 24.6, 25.666668, 26.603415, 27.480448, 30.817287, 32.20337, 34.48395, 35.8, 37.4, 37.9),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"values": [{
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}]
+}
 tracks/3/type = "method"
 tracks/3/imported = false
 tracks/3/enabled = true
@@ -475,9 +598,18 @@ tracks/3/path = NodePath("ArrowGeneratorLeft")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
 tracks/3/keys = {
-"times": PackedFloat32Array(1.8, 5.5666666, 9.433333, 11.3, 13, 13.733334, 16.166668, 16.966667, 17.666668, 19.566668, 23.933334, 28.026262, 28.937506, 29.884516, 30.817287, 31.778847, 34.98395),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"times": PackedFloat32Array(1.8, 5.5666666, 9.433333, 11.3, 13, 13.733334, 16.166668, 16.966667, 17.666668, 19.566668, 23.933334, 28.026262, 28.937506, 29.884516, 30.817287, 31.778847, 34.98395, 38.166668, 38.433334, 38.7),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
 "values": [{
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
 "args": [],
 "method": &"make_arrow"
 }, {
@@ -537,9 +669,15 @@ tracks/4/path = NodePath("ArrowGeneratorUp")
 tracks/4/interp = 1
 tracks/4/loop_wrap = true
 tracks/4/keys = {
-"times": PackedFloat32Array(1.5, 7.533333, 7.9999995, 11.866667, 16.400002, 18.61562, 20.933334, 21.377419, 23.257547, 23.733334, 28.497435, 29.394684, 30.327698, 31.778847, 34.98395),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"times": PackedFloat32Array(1.5, 7.533333, 7.9999995, 11.866667, 16.400002, 18.61562, 20.933334, 21.377419, 23.257547, 23.733334, 28.497435, 29.394684, 30.327698, 31.778847, 34.98395, 36.266666, 36.566666),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
 "values": [{
+"args": [],
+"method": &"make_arrow"
+}, {
+"args": [],
+"method": &"make_arrow"
+}, {
 "args": [],
 "method": &"make_arrow"
 }, {
