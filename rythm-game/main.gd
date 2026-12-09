@@ -50,10 +50,3 @@ func send_to_ui(area: Area2D):
 	elif area.name.contains("good"):
 		hit.emit("Good.",good_score)
 	area.get_parent().can_score = false
-
-#to test if keys work
-'''func _input(event: InputEvent) -> void:
-	if event.is_action_pressed("ui_test_up"):
-		arrow_generator_up.make_arrow()
-	if event.is_action_pressed("ui_test_down"):
-		arrow_generator.make_arrow()'''
