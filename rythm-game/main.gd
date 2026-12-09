@@ -24,35 +24,25 @@ var backgrounds: Dictionary = {
 	"Song 5" : preload("res://PNG/summer 4/Summer4.png"),
 	"Song 6" : preload("res://PNG/summer 3/Summer3.png"),
 	"Song 7" : preload("res://PNG/summer 2/Summer2.png"),
-	"Song 8" : preload("res://PNG/summer 1/Summer1.png"),
-}
+	"Song 8" : preload("res://PNG/summer 1/Summer1.png"),}
 
 func _ready():
 	animation_player.play(Global.level)
 	background.texture = backgrounds[Global.level]
 	indicator.text = animation_player.current_animation
 
-func _input(event: InputEvent) -> void:
-	if event.is_action_pressed("ui_test_up"):
-		arrow_generator_up.make_arrow()
-	if event.is_action_pressed("ui_test_down"):
-		arrow_generator.make_arrow()
-
 func _process(_delta: float) -> void:
 	for x in area_2d.get_overlapping_areas():
 		if x.get_parent().can_score == true:
 			if Input.is_action_pressed("Down1") and x.name.contains("Down"):
 				down_target.animation_player.play("Hit'")
-				send_to_ui(x)
 			if Input.is_action_pressed("Up2") and x.name.contains("Up"):
 				up_target.animation_player.play("Hit'")
-				send_to_ui(x)
 			if Input.is_action_pressed("Left3") and x.name.contains("Left"):
 				left_target.animation_player.play("Hit'")
-				send_to_ui(x)
 			if Input.is_action_pressed("Right4") and x.name.contains("Right"):
 				right_target.animation_player.play("Hit'")
-				send_to_ui(x)
+			send_to_ui(x)
 
 func send_to_ui(area: Area2D):
 	if area.name.contains("great"):
@@ -60,3 +50,10 @@ func send_to_ui(area: Area2D):
 	elif area.name.contains("good"):
 		hit.emit("Good.",good_score)
 	area.get_parent().can_score = false
+
+#to test if keys work
+'''func _input(event: InputEvent) -> void:
+	if event.is_action_pressed("ui_test_up"):
+		arrow_generator_up.make_arrow()
+	if event.is_action_pressed("ui_test_down"):
+		arrow_generator.make_arrow()'''
