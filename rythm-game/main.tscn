@@ -12,13 +12,16 @@
 [ext_resource type="AudioStream" uid="uid://cc1asfqun6sru" path="res://Music/1000 Handz - Daytime.mp3" id="8_dg77c"]
 [ext_resource type="FontFile" uid="uid://qwsp5l6c3uqb" path="res://Font/Barriecito-Regular.ttf" id="9_kek77"]
 [ext_resource type="Script" uid="uid://b6j8yyujavg17" path="res://player_feedback_ui.gd" id="10_4c57u"]
+[ext_resource type="AudioStream" uid="uid://b2arc0lxnqu1x" path="res://PNG/beep.wav" id="10_w48qg"]
+[ext_resource type="AudioStream" uid="uid://d37vyfuavod22" path="res://PNG/go.wav" id="11_vivmo"]
+[ext_resource type="PackedScene" uid="uid://noj0t3ka7ajb" path="res://end_screen.tscn" id="15_vivmo"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0xm2m"]
-size = Vector2(1183.375, 30)
+size = Vector2(1182.6875, 18)
 
 [sub_resource type="Animation" id="Animation_ycdy4"]
 resource_name = "1000 Handz"
-length = 200.0
+length = 5.0
 step = 0.0333
 tracks/0/type = "audio"
 tracks/0/imported = false
@@ -325,7 +328,7 @@ tracks/4/keys = {
 
 [sub_resource type="Animation" id="Animation_272bh"]
 resource_name = "Mr smith song"
-length = 117.0
+length = 5.0
 tracks/0/type = "audio"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -584,10 +587,74 @@ tracks/4/keys = {
 }]
 }
 
+[sub_resource type="Animation" id="Animation_2cqfq"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CanvasLayer/CenterContainer/Label:text")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": ["3"]
+}
+
+[sub_resource type="Animation" id="Animation_yaehf"]
+resource_name = "start"
+length = 1.9333333
+step = 0.0333
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CanvasLayer/CenterContainer/Label:text")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5, 1, 1.5000001, 1.9333333),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 1,
+"values": ["3", "2
+", "1
+", "Start
+", ""]
+}
+tracks/1/type = "audio"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("AudioStreamPlayer")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("10_w48qg")
+}, {
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("10_w48qg")
+}, {
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("10_w48qg")
+}, {
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("11_vivmo")
+}],
+"times": PackedFloat32Array(0, 0.5, 1, 1.5)
+}
+tracks/1/use_blend = true
+
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_5vw27"]
 _data = {
 &"1000 Handz": SubResource("Animation_ycdy4"),
-&"Mr smith song": SubResource("Animation_272bh")
+&"Mr smith song": SubResource("Animation_272bh"),
+&"RESET": SubResource("Animation_2cqfq"),
+&"start": SubResource("Animation_yaehf")
 }
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_kek77"]
@@ -597,6 +664,13 @@ size = Vector2(1169, 235)
 Label/colors/font_color = Color(1, 1, 1, 1)
 Label/colors/font_outline_color = Color(0, 0, 0, 1)
 Label/constants/outline_size = 15
+Label/font_sizes/font_size = 50
+Label/fonts/font = ExtResource("9_kek77")
+
+[sub_resource type="Theme" id="Theme_dg77c"]
+Label/colors/font_color = Color(0, 0, 0, 1)
+Label/colors/font_outline_color = Color(1, 1, 1, 1)
+Label/constants/outline_size = 5
 Label/font_sizes/font_size = 50
 Label/fonts/font = ExtResource("9_kek77")
 
@@ -613,7 +687,7 @@ texture = ExtResource("2_dg77c")
 [node name="Area2D" type="Area2D" parent="Detector" unique_id=1029241159]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Detector/Area2D" unique_id=1232461974]
-position = Vector2(571, 553)
+position = Vector2(573, 539)
 shape = SubResource("RectangleShape2D_0xm2m")
 
 [node name="DownTarget" parent="Detector" unique_id=1981538189 instance=ExtResource("7_272bh")]
@@ -655,6 +729,7 @@ shape = SubResource("RectangleShape2D_kek77")
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1020660195]
 
 [node name="MarginContainer" type="MarginContainer" parent="CanvasLayer" unique_id=1971250579]
+visible = false
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -667,6 +742,7 @@ theme_override_constants/margin_right = 10
 theme_override_constants/margin_bottom = 10
 
 [node name="PlayerFeedbackUI" type="VBoxContainer" parent="CanvasLayer/MarginContainer" unique_id=1012818071]
+visible = false
 layout_mode = 2
 script = ExtResource("10_4c57u")
 
@@ -683,5 +759,21 @@ wait_time = 0.3
 layout_mode = 2
 text = "Score: 0"
 horizontal_alignment = 2
+
+[node name="CenterContainer" type="CenterContainer" parent="CanvasLayer" unique_id=1293225686]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_dg77c")
+
+[node name="Label" type="Label" parent="CanvasLayer/CenterContainer" unique_id=1962275809]
+layout_mode = 2
+text = "3"
+
+[node name="EndScreen" parent="CanvasLayer" unique_id=294060819 instance=ExtResource("15_vivmo")]
+visible = false
 
 [connection signal="area_entered" from="garbage collector" to="garbage collector" method="_on_area_entered"]
