@@ -12,6 +12,7 @@ signal hit(indicator_text : String, score: int)
 @onready var animation_player: AnimationPlayer = $AnimationPlayer
 @onready var indicator: Label = $CanvasLayer/MarginContainer/PlayerFeedbackUI/Indicator
 @onready var background: Sprite2D = $Background
+@onready var end_screen: Control = $CanvasLayer/EndScreen
 
 @export var great_score : int =10
 @export var good_score : int = 5
@@ -27,8 +28,12 @@ var backgrounds: Dictionary = {
 	"Song 8" : preload("res://PNG/summer 1/Summer1.png"),}
 
 func _ready():
-	
+	animation_player.play("start")
+	await animation_player.animation_finished
 	animation_player.play(Global.level)
+	await animation_player.animation_finished
+	end_screen.visibility = true
+	end_screen.good_score
 	background.texture = backgrounds[Global.level]
 	indicator.text = animation_player.current_animation
 

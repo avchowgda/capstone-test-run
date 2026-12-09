@@ -12,6 +12,7 @@
 [ext_resource type="AudioStream" uid="uid://cc1asfqun6sru" path="res://Music/1000 Handz - Daytime.mp3" id="8_dg77c"]
 [ext_resource type="FontFile" uid="uid://qwsp5l6c3uqb" path="res://Font/Barriecito-Regular.ttf" id="9_kek77"]
 [ext_resource type="Script" uid="uid://b6j8yyujavg17" path="res://player_feedback_ui.gd" id="10_4c57u"]
+[ext_resource type="PackedScene" uid="uid://dos0h1u5ik4ns" path="res://end_screen.tscn" id="15_vivmo"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0xm2m"]
 size = Vector2(1183.375, 30)
@@ -821,5 +822,8 @@ wait_time = 0.3
 layout_mode = 2
 text = "Score: 0"
 horizontal_alignment = 2
+
+[node name="EndScreen" parent="CanvasLayer" unique_id=294060819 instance=ExtResource("15_vivmo")]
+visible = false
 
 [connection signal="area_entered" from="garbage collector" to="garbage collector" method="_on_area_entered"]
