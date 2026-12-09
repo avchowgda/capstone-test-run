@@ -32,21 +32,19 @@ func _ready():
 	background.texture = backgrounds[Global.level]
 	indicator.text = animation_player.current_animation
 
+@onready var Four: Dictionary = {
+	"Down": {"Action" :"Down1", "Target": down_target},
+	"Up" :{"Action" :"Up2", "Target": up_target},
+	"Left": {"Action" :"Left3", "Target": left_target},
+	"Right": {"Action" :"Right4", "Target": right_target},
+	}
 func _process(_delta: float) -> void:
 	for x in area_2d.get_overlapping_areas():
 		if x.get_parent().can_score == true:
-			if Input.is_action_pressed("Down1") and x.name.contains("Down"):
-				down_target.animation_player.play("Hit'")
-				send_to_ui(x)
-			if Input.is_action_pressed("Up2") and x.name.contains("Up"):
-				up_target.animation_player.play("Hit'")
-				send_to_ui(x)
-			if Input.is_action_pressed("Left3") and x.name.contains("Left"):
-				left_target.animation_player.play("Hit'")
-				send_to_ui(x)
-			if Input.is_action_pressed("Right4") and x.name.contains("Right"):
-				right_target.animation_player.play("Hit'")
-				send_to_ui(x)
+			for direction in Four:
+				if Input.is_action_pressed(Four[direction]["Action"]) and x.name.contains(direction):
+					Four[direction]["Target"].animation_player.play("Hit'")
+					send_to_ui(x)
 
 func send_to_ui(area: Area2D):
 	if area.name.contains("great"):
