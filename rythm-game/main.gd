@@ -12,8 +12,13 @@ signal hit(indicator_text : String, score: int)
 @onready var animation_player: AnimationPlayer = $AnimationPlayer
 @onready var indicator: Label = $CanvasLayer/MarginContainer/PlayerFeedbackUI/Indicator
 @onready var background: Sprite2D = $Background
+@onready var Four: Dictionary = {
+	"Down": {"Action" :"Down1", "Target": down_target},
+	"Up" :{"Action" :"Up2", "Target": up_target},
+	"Left": {"Action" :"Left3", "Target": left_target},
+	"Right": {"Action" :"Right4", "Target": right_target},}
 
-@export var great_score : int =10
+@export var great_score : int = 10
 @export var good_score : int = 5
 
 var backgrounds: Dictionary = {
@@ -27,17 +32,10 @@ var backgrounds: Dictionary = {
 	"Song 8" : preload("res://PNG/summer 1/Summer1.png"),}
 
 func _ready():
-	
 	animation_player.play(Global.level)
 	background.texture = backgrounds[Global.level]
 	indicator.text = animation_player.current_animation
 
-var Four: Dictionary = {
-	"Down": {"Action" :"Down1", "Target": down_target},
-	"Up" :{"Action" :"Up2", "Target": up_target},
-	"Left": {"Action" :"Left3", "Target": left_target},
-	"Right": {"Action" :"Right4", "Target": right_target},
-	}
 func _process(_delta: float) -> void:
 	for x in area_2d.get_overlapping_areas():
 		if x.get_parent().can_score == true:
