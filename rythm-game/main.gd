@@ -37,13 +37,16 @@ func _process(_delta: float) -> void:
 		if x.get_parent().can_score == true:
 			if Input.is_action_pressed("Down1") and x.name.contains("Down"):
 				down_target.animation_player.play("Hit'")
+				send_to_ui(x)
 			if Input.is_action_pressed("Up2") and x.name.contains("Up"):
 				up_target.animation_player.play("Hit'")
+				send_to_ui(x)
 			if Input.is_action_pressed("Left3") and x.name.contains("Left"):
 				left_target.animation_player.play("Hit'")
+				send_to_ui(x)
 			if Input.is_action_pressed("Right4") and x.name.contains("Right"):
 				right_target.animation_player.play("Hit'")
-			send_to_ui(x)
+				send_to_ui(x)
 
 func send_to_ui(area: Area2D):
 	if area.name.contains("great"):
