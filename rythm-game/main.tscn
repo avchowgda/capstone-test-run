@@ -12,13 +12,14 @@
 [ext_resource type="AudioStream" uid="uid://cc1asfqun6sru" path="res://Music/1000 Handz - Daytime.mp3" id="8_dg77c"]
 [ext_resource type="FontFile" uid="uid://qwsp5l6c3uqb" path="res://Font/Barriecito-Regular.ttf" id="9_kek77"]
 [ext_resource type="Script" uid="uid://b6j8yyujavg17" path="res://player_feedback_ui.gd" id="10_4c57u"]
+[ext_resource type="PackedScene" uid="uid://noj0t3ka7ajb" path="res://end_screen.tscn" id="13_ycdy4"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0xm2m"]
-size = Vector2(1183.375, 30)
+size = Vector2(1216.6875, 20)
 
 [sub_resource type="Animation" id="Animation_ycdy4"]
 resource_name = "1000 Handz"
-length = 40.0
+length = 41.0
 step = 0.0333
 tracks/0/type = "audio"
 tracks/0/imported = false
@@ -433,7 +434,7 @@ tracks/4/keys = {
 
 [sub_resource type="Animation" id="Animation_272bh"]
 resource_name = "Mr smith song"
-length = 39.5
+length = 41.0
 tracks/0/type = "audio"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -751,7 +752,7 @@ texture = ExtResource("2_dg77c")
 [node name="Area2D" type="Area2D" parent="Detector" unique_id=1029241159]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Detector/Area2D" unique_id=1232461974]
-position = Vector2(571, 553)
+position = Vector2(590, 540)
 shape = SubResource("RectangleShape2D_0xm2m")
 
 [node name="DownTarget" parent="Detector" unique_id=1981538189 instance=ExtResource("7_272bh")]
@@ -819,5 +820,8 @@ wait_time = 0.3
 layout_mode = 2
 text = "Score: 0"
 horizontal_alignment = 2
+
+[node name="EndScreen" parent="CanvasLayer" unique_id=1386999580 instance=ExtResource("13_ycdy4")]
+visible = false
 
 [connection signal="area_entered" from="garbage collector" to="garbage collector" method="_on_area_entered"]

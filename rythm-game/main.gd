@@ -11,6 +11,7 @@ signal hit(indicator_text : String, score: int)
 @onready var left_target: Node2D = $Detector/LeftTarget
 @onready var animation_player: AnimationPlayer = $AnimationPlayer
 @onready var indicator: Label = $CanvasLayer/MarginContainer/PlayerFeedbackUI/Indicator
+@onready var end_screen: Control = $CanvasLayer/EndScreen
 @onready var background: Sprite2D = $Background
 @onready var Four: Dictionary = {
 	"Down": {"Action" :"Down1", "Target": down_target},
@@ -20,6 +21,9 @@ signal hit(indicator_text : String, score: int)
 @export var current_score: int = 0
 @export var great_score : int = 10
 @export var good_score : int = 5
+
+var number_of_great_hits : int
+var number_of_good_hits: int 
 
 var backgrounds: Dictionary = {
 	"1000 Handz": {"texture" :preload("res://PNG/summer8/Summer8.png")},
@@ -36,11 +40,14 @@ func _ready():
 	background.texture = backgrounds[Global.level]["texture"]
 	indicator.text = animation_player.current_animation
 	await animation_player.animation_finished
+	end_screen.visible = true
+	end_screen.good_score.text = str(number_of_good_hits)
+	end_screen.great_score.text = str(number_of_great_hits)
+	end_screen.total_score.text = "Score :" + str(current_score)
 	
 	if current_score > Global.top_scores.get(Global.level, 0):
 		Global.top_scores[Global.level] = current_score
 	
-	get_tree().change_scene_to_file("res://level_select.tscn")
 
 
 func _process(_delta: float) -> void:
@@ -54,8 +61,10 @@ func _process(_delta: float) -> void:
 func send_to_ui(area: Area2D):
 	if area.name.contains("great"):
 		hit.emit("Great!",great_score)
+		number_of_great_hits += 1
 		current_score += great_score
 	elif area.name.contains("good"):
 		hit.emit("Good.",good_score)
+		number_of_good_hits += 1
 		current_score += good_score
 	area.get_parent().can_score = false
