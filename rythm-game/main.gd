@@ -16,25 +16,32 @@ signal hit(indicator_text : String, score: int)
 	"Down": {"Action" :"Down1", "Target": down_target},
 	"Up" :{"Action" :"Up2", "Target": up_target},
 	"Left": {"Action" :"Left3", "Target": left_target},
-	"Right": {"Action" :"Right4", "Target": right_target},}
-
+	"Right": {"Action" :"Right4", "Target": right_target}}
+@export var current_score: int = 0
 @export var great_score : int = 10
 @export var good_score : int = 5
 
 var backgrounds: Dictionary = {
-	"1000 Handz": preload("res://PNG/summer8/Summer8.png"),
-	"Mr smith song": preload("res://PNG/summer7/Summer7.png"),
+	"1000 Handz": {"texture" :preload("res://PNG/summer8/Summer8.png")},
+	"Mr smith song": {"texture" :preload("res://PNG/summer7/Summer7.png")},
 	"Song 3" : preload("res://PNG/summer6/Summer6.png"),
 	"Song 4" : preload("res://PNG/summer5/Summer5.png"),
 	"Song 5" : preload("res://PNG/summer 4/Summer4.png"),
 	"Song 6" : preload("res://PNG/summer 3/Summer3.png"),
 	"Song 7" : preload("res://PNG/summer 2/Summer2.png"),
-	"Song 8" : preload("res://PNG/summer 1/Summer1.png"),}
+	"Song 8" : preload("res://PNG/summer 1/Summer1.png")}
 
 func _ready():
 	animation_player.play(Global.level)
-	background.texture = backgrounds[Global.level]
+	background.texture = backgrounds[Global.level]["texture"]
 	indicator.text = animation_player.current_animation
+	await animation_player.animation_finished
+	
+	if current_score > Global.top_scores.get(Global.level, 0):
+		Global.top_scores[Global.level] = current_score
+	
+	get_tree().change_scene_to_file("res://level_select.tscn")
+
 
 func _process(_delta: float) -> void:
 	for x in area_2d.get_overlapping_areas():
@@ -47,6 +54,8 @@ func _process(_delta: float) -> void:
 func send_to_ui(area: Area2D):
 	if area.name.contains("great"):
 		hit.emit("Great!",great_score)
+		current_score += great_score
 	elif area.name.contains("good"):
 		hit.emit("Good.",good_score)
+		current_score += good_score
 	area.get_parent().can_score = false

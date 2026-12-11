@@ -58,12 +58,48 @@ theme_override_font_sizes/font_size = 30
 text = "Mr Smith
 
 "
+alignment = 0
 
 [node name="Song 2" type="Button" parent="CenterContainer/VBoxContainer" unique_id=225076351]
 layout_mode = 2
 theme_override_font_sizes/font_size = 30
 text = "1000 Handz
 "
+alignment = 0
+
+[node name="Mr Smith Score" type="Label" parent="." unique_id=746335217]
+layout_mode = 0
+offset_left = 584.0
+offset_top = 360.0
+offset_right = 725.0
+offset_bottom = 397.0
+theme_override_font_sizes/font_size = 30
+text = "High Score"
+
+[node name="Top Score" type="Label" parent="Mr Smith Score" unique_id=1185020295]
+layout_mode = 0
+offset_left = 152.0
+offset_top = -40.0
+offset_right = 192.0
+offset_bottom = -3.0
+theme_override_font_sizes/font_size = 30
+
+[node name="1000 Handz Score" type="Label" parent="." unique_id=1191273094]
+layout_mode = 0
+offset_left = 584.0
+offset_top = 320.0
+offset_right = 722.0
+offset_bottom = 357.0
+theme_override_font_sizes/font_size = 30
+text = "High score"
+
+[node name="Top Score2" type="Label" parent="1000 Handz Score" unique_id=971656044]
+layout_mode = 0
+offset_left = 152.0
+offset_top = 40.0
+offset_right = 192.0
+offset_bottom = 77.0
+theme_override_font_sizes/font_size = 30
 
 [connection signal="pressed" from="CenterContainer/VBoxContainer/Song 1" to="." method="_on_button_pressed" binds= ["Mr smith song"]]
 [connection signal="pressed" from="CenterContainer/VBoxContainer/Song 2" to="." method="_on_button_pressed" binds= ["1000 Handz"]]

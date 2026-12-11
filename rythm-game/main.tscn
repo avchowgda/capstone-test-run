@@ -18,7 +18,7 @@ size = Vector2(1183.375, 30)
 
 [sub_resource type="Animation" id="Animation_ycdy4"]
 resource_name = "1000 Handz"
-length = 200.0
+length = 40.0
 step = 0.0333
 tracks/0/type = "audio"
 tracks/0/imported = false
@@ -433,7 +433,7 @@ tracks/4/keys = {
 
 [sub_resource type="Animation" id="Animation_272bh"]
 resource_name = "Mr smith song"
-length = 117.0
+length = 39.5
 tracks/0/type = "audio"
 tracks/0/imported = false
 tracks/0/enabled = true
