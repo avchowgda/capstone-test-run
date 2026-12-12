@@ -15,7 +15,7 @@
 [ext_resource type="PackedScene" uid="uid://noj0t3ka7ajb" path="res://end_screen.tscn" id="13_ycdy4"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0xm2m"]
-size = Vector2(1216.6875, 20)
+size = Vector2(1232.3438, 64)
 
 [sub_resource type="Animation" id="Animation_ycdy4"]
 resource_name = "1000 Handz"
@@ -752,7 +752,7 @@ texture = ExtResource("2_dg77c")
 [node name="Area2D" type="Area2D" parent="Detector" unique_id=1029241159]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Detector/Area2D" unique_id=1232461974]
-position = Vector2(590, 540)
+position = Vector2(584.1719, 552)
 shape = SubResource("RectangleShape2D_0xm2m")
 
 [node name="DownTarget" parent="Detector" unique_id=1981538189 instance=ExtResource("7_272bh")]
@@ -788,7 +788,7 @@ libraries/ = SubResource("AnimationLibrary_5vw27")
 script = ExtResource("8_5vw27")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="garbage collector" unique_id=734182812]
-position = Vector2(585, 765)
+position = Vector2(568, 760)
 shape = SubResource("RectangleShape2D_kek77")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1020660195]
