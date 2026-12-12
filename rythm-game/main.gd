@@ -36,8 +36,11 @@ var backgrounds: Dictionary = {
 	"Song 8" : preload("res://PNG/summer 1/Summer1.png")}
 
 func _ready():
-	animation_player.play(Global.level)
 	background.texture = backgrounds[Global.level]["texture"]
+	animation_player.play("Start")
+	await animation_player.animation_finished
+	animation_player.play(Global.level)
+
 	indicator.text = animation_player.current_animation
 	await animation_player.animation_finished
 	end_screen.visible = true
