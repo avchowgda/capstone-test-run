@@ -1,24 +1,109 @@
 [gd_scene format=3 uid="uid://dxmrx4kpc8uy2"]
 
 [ext_resource type="Texture2D" uid="uid://bl2qug4rrf74k" path="res://RHTYHM GAMEE MAINSCREEN.png" id="1_il3u1"]
-[ext_resource type="FontFile" uid="uid://qwsp5l6c3uqb" path="res://Font/Barriecito-Regular.ttf" id="2_vomi7"]
+[ext_resource type="FontFile" uid="uid://bp4vc85u0omtl" path="res://FreeCheese_Font_1_0/Web Open Font Format (.woff)/FreeCheese-Regular.ttf" id="1_wevku"]
+[ext_resource type="FontFile" uid="uid://bh3ofp1axovg1" path="res://FreeCheese_Font_1_0/Web Open Font Format (.woff)/FreeCheese-Regular.woff2" id="2_apu6u"]
 [ext_resource type="Script" uid="uid://cl3m0c5xsyog8" path="res://level_select.gd" id="2_wevku"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xu7hh"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.1, 0.1, 0.1, 0.3)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_d75mr"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(1, 1, 1, 0.75)
+draw_center = false
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+expand_margin_left = 2.0
+expand_margin_top = 2.0
+expand_margin_right = 2.0
+expand_margin_bottom = 2.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_be1gp"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.225, 0.225, 0.225, 0.6)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vomi7"]
 bg_color = Color(0.9619431, 0.4056188, 1.92523e-07, 1)
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2afhe"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0, 0, 0, 0.6)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_nbj2a"]
+
 [sub_resource type="Theme" id="Theme_wevku"]
-Button/colors/font_color = Color(0.875, 0.875, 0.875, 1)
+Button/colors/font_color = Color(1, 1, 1, 1)
+Button/colors/font_disabled_color = Color(0.875, 0.875, 0.875, 0.5)
+Button/colors/font_focus_color = Color(0.95, 0.95, 0.95, 1)
+Button/colors/font_hover_color = Color(0.95, 0.95, 0.95, 1)
+Button/colors/font_hover_pressed_color = Color(1, 1, 1, 1)
 Button/colors/font_outline_color = Color(0, 0, 0, 1)
+Button/colors/font_pressed_color = Color(1, 1, 1, 1)
+Button/colors/icon_disabled_color = Color(1, 1, 1, 0.4)
+Button/colors/icon_focus_color = Color(1, 1, 1, 1)
+Button/colors/icon_hover_color = Color(1, 1, 1, 1)
+Button/colors/icon_hover_pressed_color = Color(1, 1, 1, 1)
+Button/colors/icon_normal_color = Color(1, 1, 1, 1)
+Button/colors/icon_pressed_color = Color(1, 1, 1, 1)
+Button/constants/align_to_largest_stylebox = 0
+Button/constants/h_separation = 4
+Button/constants/icon_max_width = 0
 Button/constants/outline_size = 15
 Button/font_sizes/font_size = 25
-Button/fonts/font = ExtResource("2_vomi7")
+Button/fonts/font = ExtResource("1_wevku")
+Button/styles/disabled = SubResource("StyleBoxFlat_xu7hh")
+Button/styles/focus = SubResource("StyleBoxFlat_d75mr")
+Button/styles/hover = SubResource("StyleBoxFlat_be1gp")
 Button/styles/normal = SubResource("StyleBoxFlat_vomi7")
+Button/styles/pressed = SubResource("StyleBoxFlat_2afhe")
 Label/colors/font_color = Color(1, 1, 1, 1)
 Label/colors/font_outline_color = Color(0, 0, 0, 1)
+Label/colors/font_shadow_color = Color(0, 0, 0, 0)
+Label/constants/line_spacing = 3
 Label/constants/outline_size = 15
+Label/constants/shadow_offset_x = 1
+Label/constants/shadow_offset_y = 1
+Label/constants/shadow_outline_size = 1
 Label/font_sizes/font_size = 50
-Label/fonts/font = ExtResource("2_vomi7")
+Label/fonts/font = ExtResource("2_apu6u")
+Label/styles/focus = SubResource("StyleBoxFlat_d75mr")
+Label/styles/normal = SubResource("StyleBoxEmpty_nbj2a")
 
 [node name="LevelSelect" type="Control" unique_id=314631755]
 layout_mode = 3
@@ -55,7 +140,7 @@ text = "Level Select"
 [node name="Song 1" type="Button" parent="CenterContainer/VBoxContainer" unique_id=1583958731]
 layout_mode = 2
 theme_override_font_sizes/font_size = 30
-text = "Mr Smith
+text = "  Mr Smith
 
 "
 alignment = 0
@@ -63,42 +148,42 @@ alignment = 0
 [node name="Song 2" type="Button" parent="CenterContainer/VBoxContainer" unique_id=225076351]
 layout_mode = 2
 theme_override_font_sizes/font_size = 30
-text = "1000 Handz
+text = "  1000 Handz
 "
 alignment = 0
 
 [node name="Mr Smith Score" type="Label" parent="." unique_id=746335217]
 layout_mode = 0
 offset_left = 584.0
-offset_top = 360.0
-offset_right = 725.0
-offset_bottom = 397.0
+offset_top = 355.0
+offset_right = 767.0
+offset_bottom = 392.0
 theme_override_font_sizes/font_size = 30
-text = "High Score"
+text = "High Score: "
 
 [node name="Top Score" type="Label" parent="Mr Smith Score" unique_id=1185020295]
 layout_mode = 0
-offset_left = 152.0
-offset_top = -40.0
-offset_right = 192.0
-offset_bottom = -3.0
+offset_left = 186.0
+offset_top = -42.0
+offset_right = 226.0
+offset_bottom = -5.0
 theme_override_font_sizes/font_size = 30
 
 [node name="1000 Handz Score" type="Label" parent="." unique_id=1191273094]
 layout_mode = 0
 offset_left = 584.0
-offset_top = 320.0
-offset_right = 722.0
-offset_bottom = 357.0
+offset_top = 316.0
+offset_right = 767.0
+offset_bottom = 353.0
 theme_override_font_sizes/font_size = 30
-text = "High score"
+text = "High score: "
 
 [node name="Top Score2" type="Label" parent="1000 Handz Score" unique_id=971656044]
 layout_mode = 0
-offset_left = 152.0
-offset_top = 40.0
-offset_right = 192.0
-offset_bottom = 77.0
+offset_left = 185.0
+offset_top = 38.0
+offset_right = 225.0
+offset_bottom = 75.0
 theme_override_font_sizes/font_size = 30
 
 [connection signal="pressed" from="CenterContainer/VBoxContainer/Song 1" to="." method="_on_button_pressed" binds= ["Mr smith song"]]
